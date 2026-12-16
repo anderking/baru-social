@@ -1,0 +1,11 @@
+# OS & Windows Explorer metadata
+Thumbs.db
+ehthumbs.db
+desktop.ini
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+~$*
