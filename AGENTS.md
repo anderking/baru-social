@@ -42,3 +42,7 @@ Reglas fijas de marca, vocabulario y archivos para todo trabajo dentro de este p
 - **Remoto:** `https://github.com/anderking/baru-social.git` (rama `main`).
 - **Autenticación aislada:** Este repositorio usa configuración **local** (`credential.useHttpPath = true`, `credential.username = anderking`). No modificar la configuración global de Git para no afectar otros proyectos (`anderson1794` o Azure DevOps).
 - **Límite de archivos:** Evitar subir videos pesados (`> 50 MB`) o archivos temporales al repositorio.
+
+## 6. Memoria Continua del Proyecto
+- Para conocer la cronología completa de la marca, iteraciones pasadas, aprendizajes y pendientes actuales, lee [`HISTORIAL_BARU.md`](./HISTORIAL_BARU.md) al iniciar tareas de estrategia, nuevos productos o planificación.
+- Al cerrar hitos relevantes (nuevas campañas, lanzamientos de productos o cambios de catálogo), actualiza `HISTORIAL_BARU.md` con una síntesis breve y súbelo al repositorio.
