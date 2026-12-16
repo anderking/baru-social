@@ -17,6 +17,8 @@ Reglas fijas de marca, vocabulario y archivos para todo trabajo dentro de este p
   - Precios de referencia (confirmar antes de publicar si no se pidieron explícitamente): detal **$3 c/u** o promo **2 x $5**; mayor desde 10 unidades según lote, todo a **tasa BCV**.
 - **Eslogan / servicios:** **No usar** la palabra *"bombonería"* (BARU no ofrece bombones actualmente).
 - **Oreos cubiertas / navideñas:** Referirse a ellas simplemente como **"Oreos bañadas en chocolate"** (no separar *"chocolate blanco y oscuro"* salvo que el usuario lo pida).
+  - Precios de referencia (tasa BCV): **Caja de 3: $5** · **Caja de 6: $9** · **Caja de 9: $13,50**.
+- **Cajas de regalo / pedidos corporativos (larga duración):** Recomendar productos secos que duren varios días sin refrigeración: **barras de chocolate** (con diseño de temporada si aplica), **Oreos bañadas en chocolate**, **galleticas** (porciones de 20 o adaptadas a la caja) y **galletas craqueladas de chocolate**. **No ofrecer tortas húmedas ni bombones** para este formato.
 - **Enlace de WhatsApp en redes:**
   - En **Facebook** y **Metricool**, incluir `https://wa.link/wsay3l`.
   - Recordar que en captions de **Instagram** las URLs no son clicables (el enlace activo está en la bio de `@baru.sweet`).
@@ -35,3 +37,8 @@ Reglas fijas de marca, vocabulario y archivos para todo trabajo dentro de este p
   3. `03-banner-baru`: toma superior con espacio holgado entre plato y punta, banner inferior BARU y pie `PASTELERÍA · CHOCOLATERÍA · REPOSTERÍA CREATIVA`.
   - El relleno y la cobertura deben coincidir en textura y tonalidad real (sin patrones artificiales tipo malla).
 - **Cajas de Oreos navideñas:** Mantener consistencia entre serie **con tapa y visor/lazo** (3, 6, 9) y serie **abierta sin tapa** (3, 4, 6, 9) con marshmallows y fondo navideño cálido.
+
+## 5. Git y Respaldo en GitHub
+- **Remoto:** `https://github.com/anderking/baru-social.git` (rama `main`).
+- **Autenticación aislada:** Este repositorio usa configuración **local** (`credential.useHttpPath = true`, `credential.username = anderking`). No modificar la configuración global de Git para no afectar otros proyectos (`anderson1794` o Azure DevOps).
+- **Límite de archivos:** Evitar subir videos pesados (`> 50 MB`) o archivos temporales al repositorio.

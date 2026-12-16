@@ -54,7 +54,8 @@ breve y ordenada solo por los puntos que falten:
 Estos parámetros vienen de iteraciones reales aprobadas sobre *Oreos Navideñas* y *Barras Navideñas*:
 
 ### 1. Lienzo y Zonas Seguras (Móvil / Feed / Stories / Reels)
-- Tamaño base: **`1080x1440`** (3:4 vertical).
+- **Feed, Reels y Anuncios:** Tamaño base **`1080x1440`** (relación `3:4` vertical).
+- **Stories en Metricool (Regla estricta):** Todo arte destinado a **Instagram/Facebook Stories** debe generarse obligatoriamente en relación exacta **`9:16` (`1080x1920`)**; Metricool rechaza auto-publicar historias en Instagram si la imagen es `3:4` (`0.75`).
 - Dejar **aire superior** encima del producto para que el título y el subtítulo nunca toquen ni tapen el chocolate/postre. Si la foto está muy pegada al borde superior, desplazarla ligeramente hacia abajo (`~60-70px`) con relleno superior difuminado y máscara suave (`linear-gradient`) para que no exista línea de corte.
 
 ### 2. Pastilla Superior (`BARU • BARQUISIMETO & CABUDARE`)
