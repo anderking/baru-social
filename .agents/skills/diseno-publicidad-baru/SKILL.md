@@ -38,6 +38,7 @@ breve y ordenada solo por los puntos que falten:
 
 - **Usa IA (`image-generator`) SOLO cuando sea necesario:**
   - Cambiar o limpiar el fondo real de la foto (ej. quitar pared blanca/sillas y poner árbol navideño, mesa cálida o ambiente de temporada).
+  - Extender naturalmente una foto `9:16` a formato `3:4` cuando falte aire lateral o superior (nunca rellenar los lados con blur artificial).
   - Crear variantes de presentación o props (ej. cajas con más unidades, eliminar ruido).
 - **Usa la plantilla local HTML + Chrome (`./references/plantilla-ad-baru.html` + `./scripts/render-ad.ps1`) para agregar textos, pastilla, tarjeta inferior y luces:**
   - Garantiza ortografía 100% exacta en español.

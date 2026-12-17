@@ -52,8 +52,12 @@ try {
         New-Item -ItemType Directory -Path $outDir -Force | Out-Null
     }
 
-    & ffmpeg -y -i $tempPng -q:v 2 $OutputJpgPath 2>$null
-    if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $OutputJpgPath)) {
+    $prevPref = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    & ffmpeg -y -loglevel error -i $tempPng -q:v 2 $OutputJpgPath
+    $ffmpegExit = $LASTEXITCODE
+    $ErrorActionPreference = $prevPref
+    if ($ffmpegExit -ne 0 -or -not (Test-Path -LiteralPath $OutputJpgPath)) {
         throw "Fallo la conversion a JPG con ffmpeg."
     }
 

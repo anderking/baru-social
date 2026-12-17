@@ -1,0 +1,191 @@
+{
+  "totalDurationSec": 15.87,
+  "voice": "es-VE-PaolaNeural",
+  "rate": "+2%",
+  "voiceoverFile": "voiceover.mp3",
+  "bgmFile": "bgm.mp3",
+  "scenes": [
+    {
+      "id": "narracion_continua",
+      "start": 0.25,
+      "end": 15.423,
+      "audioDur": 15.173
+    }
+  ],
+  "words": [
+    {
+      "word": "Buscas",
+      "start": 0.354,
+      "end": 0.817,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "el",
+      "start": 0.831,
+      "end": 0.954,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "regalo",
+      "start": 0.967,
+      "end": 1.348,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "perfecto",
+      "start": 1.362,
+      "end": 1.961,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "esta",
+      "start": 1.975,
+      "end": 2.261,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "Navidad",
+      "start": 2.274,
+      "end": 2.846,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "Prueba",
+      "start": 3.804,
+      "end": 4.063,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "nuestras",
+      "start": 4.076,
+      "end": 4.526,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "barras",
+      "start": 4.539,
+      "end": 4.907,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "de",
+      "start": 4.92,
+      "end": 5.016,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "chocolate",
+      "start": 5.029,
+      "end": 5.615,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "BARU",
+      "start": 5.629,
+      "end": 5.942,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "blanco",
+      "start": 6.269,
+      "end": 6.636,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "marmoleado",
+      "start": 6.65,
+      "end": 7.331,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "copo",
+      "start": 7.644,
+      "end": 7.916,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "dorado",
+      "start": 7.93,
+      "end": 8.393,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "almendras",
+      "start": 8.692,
+      "end": 9.251,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "crocantes",
+      "start": 9.264,
+      "end": 9.945,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "perlas",
+      "start": 10.258,
+      "end": 10.639,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "festivas",
+      "start": 10.653,
+      "end": 11.252,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "y",
+      "start": 11.266,
+      "end": 11.32,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "naranja",
+      "start": 11.334,
+      "end": 11.865,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "confitada",
+      "start": 11.879,
+      "end": 12.6,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "Pídelas",
+      "start": 13.553,
+      "end": 14.016,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "al",
+      "start": 14.03,
+      "end": 14.152,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "detal",
+      "start": 14.166,
+      "end": 14.588,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "o",
+      "start": 14.602,
+      "end": 14.67,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "al",
+      "start": 14.684,
+      "end": 14.792,
+      "scene": "narracion_continua"
+    },
+    {
+      "word": "mayor",
+      "start": 14.806,
+      "end": 15.283,
+      "scene": "narracion_continua"
+    }
+  ]
+}

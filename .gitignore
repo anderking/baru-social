@@ -5,7 +5,34 @@ desktop.ini
 Desktop.ini
 .DS_Store
 
-# Temporary files
+# Temporary & log files
 *.tmp
 *.temp
+*.log
 ~$*
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node, Hyperframes & render outputs
+node_modules/
+out/
+.hyperframes/
+**/.hyperframes/
+assets/*.mp4
+videos-hyperframes/*/assets/*.mp4
+videos-hyperframes/*/assets/*.mov
+videos-hyperframes/*/assets/*.webm
+videos-hyperframes/*/assets/*.mp3
+videos-hyperframes/*/assets/*.wav
+
+# Raw & rendered video workspace folders (local only)
+videos-brutos/
+videos-editados/*
+!videos-editados/.gitkeep
+media-entrada/videos/*
+!media-entrada/videos/.gitkeep
+media-entrada/imagenes/*
+!media-entrada/imagenes/.gitkeep
