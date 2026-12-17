@@ -7,6 +7,7 @@ Guía rápida de mensajes probados para copiar, pegar y adaptar en **WhatsApp**,
 > - Usar **"Oreos bañadas en chocolate"** (sin dividir blanco/oscuro salvo pedido expreso).
 > - Todos los precios son referenciados a **tasa BCV**; pedidos bajo encargo / lotes grandes se confirman con **50% de abono**.
 > - En **WhatsApp y Facebook** usar el enlace directo `https://wa.link/wsay3l`; en **comentarios o captions de Instagram** dirigir al **DM o al link en la bio** (las URLs no son clicables ahí).
+> - **Tienda física:** No mencionar *"no tenemos tienda física"* de entrada en mensajes generales; aclararlo únicamente si el cliente pregunta por la ubicación.
 
 ---
 
@@ -17,7 +18,7 @@ Guía rápida de mensajes probados para copiar, pegar y adaptar en **WhatsApp**,
 ```text
 ¡Hola! 😊 Qué gusto saludarte, gracias por escribir a BARU.
 
-No contamos con tienda física, pero hacemos entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona 🛵✨
+Hacemos entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona 🛵✨
 
 Actualmente puedes encargarnos:
 🍫 Barras de chocolate (entrega inmediata al detal: $3 c/u o promo 2 x $5 · lotes al mayor desde 10 unidades)
@@ -65,7 +66,7 @@ Si prefieres, puedes escribirnos directo por WhatsApp aquí 👉 https://wa.link
 
 Vienen decoradas y selladas individualmente en sus bolsitas listas para entregar ✨
 
-📍 No tenemos tienda física, hacemos entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona (para lotes grandes bajo pedido trabajamos con el 50% de abono).
+📍 Hacemos entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona (para lotes grandes bajo pedido trabajamos con el 50% de abono).
 
 ¿Cuántas barras te gustaría encargar y para qué fecha? 🎄
 ```
@@ -197,7 +198,7 @@ Todas se preparan frescas, vienen decoradas con motivos navideños y selladas in
 
 **Pregunta 3:** `¿Con cuánto tiempo se encargan y hacen delivery?`
 ```text
-No tenemos tienda física, pero realizamos entregas en Barquisimeto y Cabudare 📍
+Realizamos entregas en Barquisimeto y Cabudare 📍
 
 Para pedidos al detal contamos con entrega inmediata, y los encargos por lote agendados se confirman con el 50% de abono a tasa BCV. Contamos con delivery cotizado según tu zona 🛵✨
 
