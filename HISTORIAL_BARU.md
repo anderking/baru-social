@@ -43,6 +43,13 @@ Documento vivo con la síntesis cronológica de la marca, aprendizajes clave de 
 - Consolidación de carpetas en `c:\Users\ander\OneDrive\Desktop\Baru` y renombrado descriptivo por producto/temporada.
 - Creación de `AGENTS.md`, la skill reutilizable `diseno-publicidad-baru` (con plantilla HTML y script de render), y respaldo versionado en GitHub (`https://github.com/anderking/baru-social.git`, rama `main`).
 
+### Etapa 6: Flujo Automatizado de Reels con Hyperframes y Plantilla Maestra *(16–17 dic 2026)*
+- **Infraestructura de video:** Se habilitó el stack `Hyperframes 0.10.46` + `FFmpeg 9.1` + `faster-whisper 1.2.1` + `edge-tts 7.4.2`, carpetas (`scripts/`, `videos-hyperframes/`, `media-entrada/`, `videos-editados/`) y `.gitignore` actualizado.
+- **Primer Reel publicitario aprobado (`reels-barras-navidad-v01.mp4`, `20.80 s`):**
+  - Se renombró `barras-navidad-regalos-coco-arbol-02.jpeg` (como **Coco Crocante**) y `barras-navidad-blanco-marmoleado-corona-arbol-02.jpeg`, incorporando además las barras navideñas `ho-ho-ho`, `arbolito-zigzag` y `duo-arbolitos`, y ajustando la 4.ª barra a **Almendras Enteras** para evitar repetir *"crocante"*.
+  - Tras 9 iteraciones (`v1 → v9`) se consolidó el estándar de locución natural (`es-VE-SebastianNeural`, `rate="+0%"`, `pitch="+0Hz"`), pausas exactas (`0.5 s` / `1.0 s`), tipografía (`30 px / 59 px / 30 px`) y tarjeta de cierre oficial (`AL DETAL Y AL MAYOR BAJO PEDIDO`, `Instagram → @baru.sweet`, `WhatsApp → 04245843331`, `Precios a tasa BCV`).
+- **Documentación reutilizable:** Se creó [`TEMPLATE_REEL_BARU.md`](./TEMPLATE_REEL_BARU.md) como plantilla maestra para próximas campañas (como cajas de Oreos de 3, 6 y 9 unidades).
+
 ---
 
 ## 2. Aprendizajes Clave (Para No Repetir Errores)
@@ -53,9 +60,8 @@ Documento vivo con la síntesis cronológica de la marca, aprendizajes clave de 
 ---
 
 ## 3. Hoja de Ruta (Pendientes y Siguientes Pasos)
-- [ ] **Brownies pendientes (`tortas & brownies/`):** Editar la serie estándar (`01-plato-casa`, `02-mesa-madera`, `03-banner-baru`) para las dos fotos recién agregadas:
-  - `WhatsApp Image 2026-12-15 at 9.54.42 PM.jpeg` *(Brownie de Samba)*.
-  - `WhatsApp Image 2026-12-15 at 9.54.43 PM.jpeg` *(Brownie de Chocolate)*.
+- [x] **Brownie de Samba (`tortas & brownies/`):** Serie estándar completada a partir de `WhatsApp Image 2026-12-15 at 9.54.42 PM.jpeg` (`porcion-brownie-samba-01-plato-casa.jpg`, `02-mesa-madera.jpg`, `03-banner-baru.jpg`) y Story promocional del día (`stories/story-brownies-pistacho-samba-01-9x16.jpg`) junto con **Brownie de Pistacho**.
+- [ ] **Brownie de Chocolate pendiente (`tortas & brownies/`):** Editar la serie estándar (`01-plato-casa`, `02-mesa-madera`, `03-banner-baru`) para `WhatsApp Image 2026-12-15 at 9.54.43 PM.jpeg` *(Brownie de Chocolate)*.
 - [ ] **Pauta de video ASMR:** Evaluar relanzar o mejorar descripción del Reel ASMR empaquetando barras de chocolate (`https://www.instagram.com/p/DYHzM8vCIhu/`) para futura publicidad.
 - [ ] **Nuevas temporadas 2027:** Adaptar la skill `diseno-publicidad-baru` a futuras campañas (**San Valentín**, **Día de las Madres**, lanzamientos y lotes corporativos).
 - [ ] **Mantenimiento continuo:** Al cerrar nuevos productos o campañas importantes, resumir lo logrado aquí y respaldar con `git commit` + `git push`.

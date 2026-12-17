@@ -41,7 +41,7 @@
         object-fit: cover;
       }
       .scene-photo-cta {
-        filter: blur(10px) brightness(0.62);
+        filter: blur(6px) brightness(0.72);
       }
       .vignette-top {
         position: absolute;
@@ -75,7 +75,7 @@
         position: absolute;
         top: 184px;
         left: 120px;
-        width: 740px;
+        width: 760px;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -90,7 +90,7 @@
         border: 1.5px solid rgba(255, 238, 228, 0.36);
         color: #FAF3EC;
         font-family: "Montserrat", sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
@@ -98,7 +98,7 @@
       }
       .title-main {
         font-family: "Playfair Display", Georgia, serif;
-        font-size: 58px;
+        font-size: 59px;
         font-weight: 700;
         line-height: 1.06;
         color: #FFFFFF;
@@ -107,22 +107,22 @@
       }
       .subtitle-top {
         font-family: "Montserrat", sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 700;
         color: #FAF3EC;
         text-shadow: 0 3px 14px rgba(0, 0, 0, 0.9);
       }
       .bottom-card-wrap {
         position: absolute;
-        top: 560px;
+        top: 520px;
         left: 120px;
-        width: 660px;
+        width: 700px;
       }
       .bottom-card {
         width: 100%;
         background: #EFE8DE;
         border-radius: 22px;
-        padding: 16px 24px;
+        padding: 20px 26px;
         box-shadow: 0 16px 40px rgba(0, 0, 0, 0.62);
       }
       .bottom-headline {
@@ -131,49 +131,75 @@
         font-weight: 700;
         color: #3D2016;
         text-transform: uppercase;
-        line-height: 1.15;
+        line-height: 1.18;
       }
       .bottom-divider {
         width: 100%;
         height: 1.5px;
         background: rgba(61, 32, 22, 0.34);
-        margin: 8px 0;
+        margin: 12px 0;
       }
-      .bottom-subline {
+      .bottom-subline,
+      .bottom-sublines {
         font-family: "Montserrat", sans-serif;
         font-size: 28px;
         font-weight: 700;
         color: #3D2016;
-        line-height: 1.24;
+        line-height: 1.28;
+      }
+      .bottom-sublines {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
       }
     </style>
   </head>
   <body>
     <div
       id="root"
-      data-composition-id="scenes-3"
+      data-composition-id="scenes-1"
       data-start="0"
-      data-duration="15.87"
+      data-duration="20.79"
       data-width="1080"
       data-height="1920"
     >
-      <div id="scenes-3-sc-1" class="clip scene-slot" data-start="13.30" data-duration="2.57" data-track-index="0">
-        <div id="scenes-3-sc-1-inner" class="scene-inner">
-          <img id="scenes-3-sc-1-img" class="scene-photo scene-photo-cta" data-layout-allow-overflow src="assets/barras-feliz-navidad-arbol.jpg" alt="" />
+      <div id="scenes-1-sc-1" class="clip scene-slot" data-start="0.00" data-duration="3.05" data-track-index="0">
+        <div id="scenes-1-sc-1-inner" class="scene-inner">
+          <img id="scenes-1-sc-1-img" class="scene-photo" data-layout-allow-overflow data-layout-allow-occlusion src="assets/barras-feliz-navidad-arbol.jpg" alt="" />
           <div class="vignette-top"></div>
           <div class="vignette-bottom"></div>
-          <div class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+          <div id="scenes-1-sc-1-hdr" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
             <div class="pill-brand">BARU • BARQUISIMETO &amp; CABUDARE</div>
-            <div class="title-main">¡Reserva las tuyas!</div>
-            <div class="subtitle-top">Entregas frescas bajo pedido</div>
+            <div class="title-main">Barras de Chocolate</div>
+            <div class="subtitle-top">Edición Especial de Navidad</div>
           </div>
-          <div class="bottom-card-wrap">
-            <div class="bottom-card">
-              <div class="bottom-headline">AL DETAL Y AL MAYOR</div>
-              <div class="bottom-divider"></div>
-              <div class="bottom-subline">@baru.sweet · Pedidos al WhatsApp · Tasa BCV</div>
-            </div>
+
+        </div>
+      </div>
+      <div id="scenes-1-sc-2" class="clip scene-slot" data-start="2.80" data-duration="3.30" data-track-index="1">
+        <div id="scenes-1-sc-2-inner" class="scene-inner">
+          <img id="scenes-1-sc-2-img" class="scene-photo" data-layout-allow-overflow data-layout-allow-occlusion src="assets/barras-navidad-ho-ho-ho-arbol-02.jpeg" alt="" />
+          <div class="vignette-top"></div>
+          <div class="vignette-bottom"></div>
+          <div id="scenes-1-sc-2-hdr" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+            <div class="pill-brand">BARU • NAVIDAD</div>
+            <div class="title-main">Edición Ho Ho Ho</div>
+            <div class="subtitle-top">Chocolate oscuro y semillas</div>
           </div>
+
+        </div>
+      </div>
+      <div id="scenes-1-sc-3" class="clip scene-slot" data-start="5.85" data-duration="2.00" data-track-index="2">
+        <div id="scenes-1-sc-3-inner" class="scene-inner">
+          <img id="scenes-1-sc-3-img" class="scene-photo" data-layout-allow-overflow data-layout-allow-occlusion src="assets/barras-navidad-blanco-marmoleado-corona-arbol-02.jpeg" alt="" />
+          <div class="vignette-top"></div>
+          <div class="vignette-bottom"></div>
+          <div id="scenes-1-sc-3-hdr" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+            <div class="pill-brand">BARU • REPOSTERÍA</div>
+            <div class="title-main">Blanco Marmoleado</div>
+            <div class="subtitle-top">Corona y regalos</div>
+          </div>
+
         </div>
       </div>
     </div>
@@ -184,14 +210,16 @@
       (function () {
         var tl = gsap.timeline({ paused: true });
 
-        function animateScene(innerId, imgId, start, dur, sFrom, sTo, xFrom, xTo, isFirst, isLast) {
+        function animateScene(innerId, imgId, hdrId, start, dur, sFrom, sTo, xFrom, xTo, isFirst, isLast) {
           var inner = document.getElementById(innerId);
           var img = document.getElementById(imgId);
-          var fade = Math.min(0.30, dur * 0.25);
+          var hdr = document.getElementById(hdrId);
+          var fade = Math.min(0.28, dur * 0.25);
 
           if (isFirst) {
             tl.set(inner, { visibility: "visible", opacity: 1 }, 0);
           } else {
+            tl.set(hdr, { autoAlpha: 1 }, 0);
             tl.set(inner, { visibility: "visible", opacity: 0 }, start);
             tl.fromTo(
               inner,
@@ -207,20 +235,29 @@
             start
           );
           if (!isLast) {
+            var hdrOut = start + dur - fade;
+            tl.fromTo(
+              hdr,
+              { autoAlpha: 1 },
+              { autoAlpha: 0, duration: 0.12, ease: "power2.in", immediateRender: false },
+              Math.max(start + 0.1, hdrOut - 0.12)
+            );
             tl.fromTo(
               inner,
               { opacity: 1 },
               { opacity: 0, duration: fade, ease: "power2.in", immediateRender: false },
-              start + dur - fade
+              hdrOut
             );
             tl.set(inner, { opacity: 0, visibility: "hidden" }, start + dur);
           }
         }
 
-        animateScene("scenes-3-sc-1-inner", "scenes-3-sc-1-img", 13.30, 2.57, 1.03, 1.10, -12, 12, false, true);
+        animateScene("scenes-1-sc-1-inner", "scenes-1-sc-1-img", "scenes-1-sc-1-hdr", 0.00, 3.05, 1.03, 1.10, -12, 12, true, false);
+        animateScene("scenes-1-sc-2-inner", "scenes-1-sc-2-img", "scenes-1-sc-2-hdr", 2.80, 3.30, 1.10, 1.03, 12, -12, false, false);
+        animateScene("scenes-1-sc-3-inner", "scenes-1-sc-3-img", "scenes-1-sc-3-hdr", 5.85, 2.00, 1.03, 1.10, -12, 12, false, false);
 
         tl.seek(0);
-        window.__timelines["scenes-3"] = tl;
+        window.__timelines["scenes-1"] = tl;
       })();
     </script>
   </body>

@@ -41,6 +41,7 @@ def build_image_scenes_html(
         sid = f"{comp_id}-sc-{idx + 1}"
         inner_id = f"{sid}-inner"
         img_id = f"{sid}-img"
+        hdr_id = f"{sid}-hdr"
         start = float(sc["start"])
         dur = float(sc["duration"])
         is_first = "true" if (comp_id == "scenes-1" and idx == 0 and start <= 0.05) else "false"
@@ -49,7 +50,17 @@ def build_image_scenes_html(
         title = html.escape(str(sc.get("title", "")))
         subtitle = html.escape(str(sc.get("subtitle", "")))
         card_headline = html.escape(str(sc.get("card_headline", "")))
-        card_subline = html.escape(str(sc.get("card_subline", "")))
+        card_sublines_raw = sc.get("card_sublines")
+        if card_sublines_raw:
+            subline_items = "".join(
+                f"<div>{html.escape(str(line))}</div>" for line in card_sublines_raw
+            )
+            subline_block = f'<div class="bottom-sublines">{subline_items}</div>'
+            has_sub = True
+        else:
+            card_subline = html.escape(str(sc.get("card_subline", "")))
+            subline_block = f'<div class="bottom-subline">{card_subline}</div>' if card_subline else ""
+            has_sub = bool(card_subline)
 
         src_path = Path(sc["image"])
         if src_path.exists():
@@ -60,13 +71,13 @@ def build_image_scenes_html(
             rel_img = str(sc["image"])
 
         bottom_card_html = ""
-        if card_headline or card_subline:
-            divider = '<div class="bottom-divider"></div>' if (card_headline and card_subline) else ""
+        if card_headline or has_sub:
+            divider = '<div class="bottom-divider"></div>' if (card_headline and has_sub) else ""
             bottom_card_html = f"""          <div class="bottom-card-wrap">
             <div class="bottom-card">
               <div class="bottom-headline">{card_headline}</div>
               {divider}
-              <div class="bottom-subline">{card_subline}</div>
+              {subline_block}
             </div>
           </div>"""
 
@@ -80,10 +91,10 @@ def build_image_scenes_html(
         clips_markup.append(
             f"""      <div id="{sid}" class="clip scene-slot" data-start="{start:.2f}" data-duration="{dur:.2f}" data-track-index="{idx}">
         <div id="{inner_id}" class="scene-inner">
-          <img id="{img_id}" class="scene-photo{blur_class}" data-layout-allow-overflow src="{html.escape(rel_img)}" alt="" />
+          <img id="{img_id}" class="scene-photo{blur_class}" data-layout-allow-overflow data-layout-allow-occlusion src="{html.escape(rel_img)}" alt="" />
           <div class="vignette-top"></div>
           <div class="vignette-bottom"></div>
-          <div class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+          <div id="{hdr_id}" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
             <div class="pill-brand">{pill}</div>
             <div class="title-main">{title}</div>
             <div class="subtitle-top">{subtitle}</div>
@@ -93,7 +104,7 @@ def build_image_scenes_html(
       </div>"""
         )
         js_calls.append(
-            f'        animateScene("{inner_id}", "{img_id}", {start:.2f}, {dur:.2f}, {s_from:.2f}, {s_to:.2f}, {x_from}, {x_to}, {is_first}, {is_last});'
+            f'        animateScene("{inner_id}", "{img_id}", "{hdr_id}", {start:.2f}, {dur:.2f}, {s_from:.2f}, {s_to:.2f}, {x_from}, {x_to}, {is_first}, {is_last});'
         )
 
     return f"""<!doctype html>
@@ -139,7 +150,7 @@ def build_image_scenes_html(
         object-fit: cover;
       }}
       .scene-photo-cta {{
-        filter: blur(10px) brightness(0.62);
+        filter: blur(6px) brightness(0.72);
       }}
       .vignette-top {{
         position: absolute;
@@ -173,7 +184,7 @@ def build_image_scenes_html(
         position: absolute;
         top: 184px;
         left: 120px;
-        width: 740px;
+        width: 760px;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -188,7 +199,7 @@ def build_image_scenes_html(
         border: 1.5px solid {BARU_PALETTE["pill_border"]};
         color: {BARU_PALETTE["warm_cream"]};
         font-family: "Montserrat", sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
@@ -196,7 +207,7 @@ def build_image_scenes_html(
       }}
       .title-main {{
         font-family: "Playfair Display", Georgia, serif;
-        font-size: 58px;
+        font-size: 59px;
         font-weight: 700;
         line-height: 1.06;
         color: {BARU_PALETTE["white"]};
@@ -205,22 +216,22 @@ def build_image_scenes_html(
       }}
       .subtitle-top {{
         font-family: "Montserrat", sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 700;
         color: {BARU_PALETTE["warm_cream"]};
         text-shadow: 0 3px 14px rgba(0, 0, 0, 0.9);
       }}
       .bottom-card-wrap {{
         position: absolute;
-        top: 560px;
+        top: 520px;
         left: 120px;
-        width: 660px;
+        width: 700px;
       }}
       .bottom-card {{
         width: 100%;
         background: {BARU_PALETTE["cream_card"]};
         border-radius: 22px;
-        padding: 16px 24px;
+        padding: 20px 26px;
         box-shadow: 0 16px 40px rgba(0, 0, 0, 0.62);
       }}
       .bottom-headline {{
@@ -229,20 +240,26 @@ def build_image_scenes_html(
         font-weight: 700;
         color: {BARU_PALETTE["cacao_ink"]};
         text-transform: uppercase;
-        line-height: 1.15;
+        line-height: 1.18;
       }}
       .bottom-divider {{
         width: 100%;
         height: 1.5px;
         background: rgba(61, 32, 22, 0.34);
-        margin: 8px 0;
+        margin: 12px 0;
       }}
-      .bottom-subline {{
+      .bottom-subline,
+      .bottom-sublines {{
         font-family: "Montserrat", sans-serif;
         font-size: 28px;
         font-weight: 700;
         color: {BARU_PALETTE["cacao_ink"]};
-        line-height: 1.24;
+        line-height: 1.28;
+      }}
+      .bottom-sublines {{
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
       }}
     </style>
   </head>
@@ -264,14 +281,16 @@ def build_image_scenes_html(
       (function () {{
         var tl = gsap.timeline({{ paused: true }});
 
-        function animateScene(innerId, imgId, start, dur, sFrom, sTo, xFrom, xTo, isFirst, isLast) {{
+        function animateScene(innerId, imgId, hdrId, start, dur, sFrom, sTo, xFrom, xTo, isFirst, isLast) {{
           var inner = document.getElementById(innerId);
           var img = document.getElementById(imgId);
-          var fade = Math.min(0.30, dur * 0.25);
+          var hdr = document.getElementById(hdrId);
+          var fade = Math.min(0.28, dur * 0.25);
 
           if (isFirst) {{
             tl.set(inner, {{ visibility: "visible", opacity: 1 }}, 0);
           }} else {{
+            tl.set(hdr, {{ autoAlpha: 1 }}, 0);
             tl.set(inner, {{ visibility: "visible", opacity: 0 }}, start);
             tl.fromTo(
               inner,
@@ -287,11 +306,18 @@ def build_image_scenes_html(
             start
           );
           if (!isLast) {{
+            var hdrOut = start + dur - fade;
+            tl.fromTo(
+              hdr,
+              {{ autoAlpha: 1 }},
+              {{ autoAlpha: 0, duration: 0.12, ease: "power2.in", immediateRender: false }},
+              Math.max(start + 0.1, hdrOut - 0.12)
+            );
             tl.fromTo(
               inner,
               {{ opacity: 1 }},
               {{ opacity: 0, duration: fade, ease: "power2.in", immediateRender: false }},
-              start + dur - fade
+              hdrOut
             );
             tl.set(inner, {{ opacity: 0, visibility: "hidden" }}, start + dur);
           }}

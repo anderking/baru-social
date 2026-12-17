@@ -23,8 +23,9 @@ import edge_tts
 
 from baru_hf_common import probe_duration
 
-DEFAULT_VOICE = "es-VE-PaolaNeural"
-DEFAULT_RATE = "-2%"
+DEFAULT_VOICE = "es-VE-SebastianNeural"
+DEFAULT_RATE = "+0%"
+DEFAULT_PITCH = "+0Hz"
 
 
 async def synth_scene(
@@ -33,10 +34,13 @@ async def synth_scene(
     voice: str,
     rate: str,
     tmp_dir: Path,
+    pitch: str = DEFAULT_PITCH,
 ) -> tuple[Path, float, list[dict[str, Any]]]:
     """Sintetiza una escena con edge-tts y captura marcas WordBoundary."""
     mp3_path = tmp_dir / f"scene_{idx:02d}.mp3"
-    communicate = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    communicate = edge_tts.Communicate(
+        text, voice, rate=rate, pitch=pitch, boundary="WordBoundary"
+    )
     words: list[dict[str, Any]] = []
     with open(mp3_path, "wb") as f:
         async for chunk in communicate.stream():
@@ -160,6 +164,7 @@ async def build_voiceover(
     out_dir: Path,
     voice: str = DEFAULT_VOICE,
     rate: str = DEFAULT_RATE,
+    pitch: str = DEFAULT_PITCH,
     gap: float = 0.25,
     lead_in: float = 0.25,
     with_bgm: bool = False,
@@ -178,7 +183,9 @@ async def build_voiceover(
 
         if continuous:
             full_text = " ".join(str(sc["text"]).strip() for sc in scenes if sc.get("text"))
-            mp3_path, raw_dur, words = await synth_scene(0, full_text, voice, rate, tmp_dir)
+            mp3_path, raw_dur, words = await synth_scene(
+                0, full_text, voice, rate, tmp_dir, pitch=pitch
+            )
             if force_whisper or not words:
                 words = align_with_whisper(mp3_path)
             last_end = max((float(w["end"]) for w in words), default=raw_dur)
@@ -207,26 +214,39 @@ async def build_voiceover(
         else:
             for idx, sc in enumerate(scenes):
                 sc_id = sc.get("id") or f"escena_{idx + 1}"
-                mp3_path, raw_dur, words = await synth_scene(idx, sc["text"], voice, rate, tmp_dir)
+                sc_voice = sc.get("voice", voice)
+                sc_rate = sc.get("rate", rate)
+                sc_pitch = sc.get("pitch", pitch)
+                sc_gap = float(sc.get("gap", gap))
+                mp3_path, raw_dur, words = await synth_scene(
+                    idx, sc["text"], sc_voice, sc_rate, tmp_dir, pitch=sc_pitch
+                )
                 if force_whisper or not words:
                     words = align_with_whisper(mp3_path)
 
                 last_end = max((float(w["end"]) for w in words), default=raw_dur)
                 usable_dur = min(raw_dur, round(last_end + 0.10, 3))
                 start_t = round(cursor, 3)
-                end_t = round(start_t + usable_dur + gap, 3)
+                end_t = round(start_t + usable_dur + sc_gap, 3)
                 timeline_scenes.append(
                     {
                         "id": sc_id,
                         "start": start_t,
                         "end": end_t,
                         "audioDur": round(usable_dur, 3),
+                        "gapAfter": sc_gap,
                     }
                 )
-                for w in words:
+                display_words = sc.get("display_words")
+                for w_idx, w in enumerate(words):
+                    word_txt = (
+                        display_words[w_idx]
+                        if isinstance(display_words, list) and w_idx < len(display_words)
+                        else w["word"]
+                    )
                     all_words.append(
                         {
-                            "word": w["word"],
+                            "word": word_txt,
                             "start": round(start_t + float(w["start"]), 3),
                             "end": round(start_t + float(w["end"]), 3),
                             "scene": sc_id,
@@ -251,7 +271,7 @@ async def build_voiceover(
         mix_inputs = "".join(f"[a{idx}]" for idx in range(len(concat_inputs)))
         filter_parts.append(
             f"{mix_inputs}amix=inputs={len(concat_inputs)}:normalize=0,"
-            "highpass=f=85,lowpass=f=11000,equalizer=f=3200:t=q:w=1.2:g=2.2,"
+            "highpass=f=80,lowpass=f=10500,equalizer=f=220:t=q:w=1.2:g=1.6,"
             f"loudnorm=I=-16:TP=-1.5:LRA=8,aresample=48000,apad=whole_dur={total_sec:.3f}[vo]"
         )
         cmd.extend(
@@ -315,6 +335,7 @@ def main() -> None:
     parser.add_argument("--out-dir", required=True, help="Carpeta assets/ de destino")
     parser.add_argument("--voice", default=DEFAULT_VOICE, help=f"Voz edge-tts (default: {DEFAULT_VOICE})")
     parser.add_argument("--rate", default=DEFAULT_RATE, help=f"Velocidad edge-tts (default: {DEFAULT_RATE})")
+    parser.add_argument("--pitch", default=DEFAULT_PITCH, help=f"Tono edge-tts (default: {DEFAULT_PITCH})")
     parser.add_argument("--gap", type=float, default=0.25, help="Pausa entre escenas en segundos")
     parser.add_argument("--lead-in", type=float, default=0.25, help="Aire inicial en segundos")
     parser.add_argument("--with-bgm", action="store_true", help="Genera bgm.mp3 cálida de acompañamiento")
@@ -327,11 +348,13 @@ def main() -> None:
         scenes = cfg["scenes"]
         voice = cfg.get("voice", args.voice)
         rate = cfg.get("rate", args.rate)
+        pitch = cfg.get("pitch", args.pitch)
         continuous = bool(cfg.get("continuous", args.continuous))
     elif args.text:
         scenes = [{"id": "escena_1", "text": args.text}]
         voice = args.voice
         rate = args.rate
+        pitch = args.pitch
         continuous = args.continuous
     else:
         raise SystemExit("Debes pasar --config o --text.")
@@ -342,6 +365,7 @@ def main() -> None:
             out_dir=Path(args.out_dir).resolve(),
             voice=voice,
             rate=rate,
+            pitch=pitch,
             gap=args.gap,
             lead_in=args.lead_in,
             with_bgm=args.with_bgm,

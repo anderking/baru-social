@@ -57,7 +57,8 @@ Reglas fijas de marca, vocabulario y archivos para todo trabajo dentro de este p
   `node "C:\Users\ander\.agents\skills\hyperframes\scripts\plugin-cli.mjs" <comando>`
 - **Runtime del equipo:** `Node.js v24.22.1`, `Python 3.12.10`, `FFmpeg / FFprobe 9.1-full_build`.
 - **Transcripción / alineación:** `faster-whisper 1.2.1` (modelo `small`, CPU `int8`).
-- **Locución IA (cuando no haya audio propio):** `edge-tts 7.4.2` (voz natural en español latino, por defecto `es-VE-PaolaNeural` con `rate="-2%"`, o `es-VE-SebastianNeural` / `es-CO-SalomeNeural` / `es-CO-GonzaloNeural`).
+- **Locución IA (cuando no haya audio propio):** `edge-tts 7.4.2` (voz natural en español latino, por defecto `es-VE-SebastianNeural` en `rate="+0%"` y `pitch="+0Hz"` con EQ cálida `220 Hz`, o `es-CO-GonzaloNeural` / `es-CO-SalomeNeural` / `es-MX-DaliaNeural`).
+- **Plantilla maestra aprobada para Reels de imágenes (`v9`):** [`TEMPLATE_REEL_BARU.md`](./TEMPLATE_REEL_BARU.md) — contiene todas las definiciones exactas de paleta, tamaños (`30 px / 59 px / 30 px`), pausas (`0.5 s / 1.0 s`), tarjeta de cierre (`AL DETAL Y AL MAYOR BAJO PEDIDO`, `Instagram → @baru.sweet`, `WhatsApp → 04245843331`, `Precios a tasa BCV`) e historial de iteraciones (`v1 → v9`).
 - **Skills de video disponibles (`C:\Users\ander\.agents\skills\`):** `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `style-sampling`, `slideshow`.
 
 ### 7.2 Carpetas del Flujo de Video

@@ -41,7 +41,7 @@
         object-fit: cover;
       }
       .scene-photo-cta {
-        filter: blur(10px) brightness(0.62);
+        filter: blur(6px) brightness(0.72);
       }
       .vignette-top {
         position: absolute;
@@ -75,7 +75,7 @@
         position: absolute;
         top: 184px;
         left: 120px;
-        width: 740px;
+        width: 760px;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -90,7 +90,7 @@
         border: 1.5px solid rgba(255, 238, 228, 0.36);
         color: #FAF3EC;
         font-family: "Montserrat", sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 700;
         letter-spacing: 0.04em;
         text-transform: uppercase;
@@ -98,7 +98,7 @@
       }
       .title-main {
         font-family: "Playfair Display", Georgia, serif;
-        font-size: 58px;
+        font-size: 59px;
         font-weight: 700;
         line-height: 1.06;
         color: #FFFFFF;
@@ -107,22 +107,22 @@
       }
       .subtitle-top {
         font-family: "Montserrat", sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 700;
         color: #FAF3EC;
         text-shadow: 0 3px 14px rgba(0, 0, 0, 0.9);
       }
       .bottom-card-wrap {
         position: absolute;
-        top: 560px;
+        top: 520px;
         left: 120px;
-        width: 660px;
+        width: 700px;
       }
       .bottom-card {
         width: 100%;
         background: #EFE8DE;
         border-radius: 22px;
-        padding: 16px 24px;
+        padding: 20px 26px;
         box-shadow: 0 16px 40px rgba(0, 0, 0, 0.62);
       }
       .bottom-headline {
@@ -131,20 +131,26 @@
         font-weight: 700;
         color: #3D2016;
         text-transform: uppercase;
-        line-height: 1.15;
+        line-height: 1.18;
       }
       .bottom-divider {
         width: 100%;
         height: 1.5px;
         background: rgba(61, 32, 22, 0.34);
-        margin: 8px 0;
+        margin: 12px 0;
       }
-      .bottom-subline {
+      .bottom-subline,
+      .bottom-sublines {
         font-family: "Montserrat", sans-serif;
         font-size: 28px;
         font-weight: 700;
         color: #3D2016;
-        line-height: 1.24;
+        line-height: 1.28;
+      }
+      .bottom-sublines {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
       }
     </style>
   </head>
@@ -153,45 +159,45 @@
       id="root"
       data-composition-id="scenes-2"
       data-start="0"
-      data-duration="15.87"
+      data-duration="20.79"
       data-width="1080"
       data-height="1920"
     >
-      <div id="scenes-2-sc-1" class="clip scene-slot" data-start="8.45" data-duration="1.80" data-track-index="0">
+      <div id="scenes-2-sc-1" class="clip scene-slot" data-start="7.60" data-duration="2.10" data-track-index="0">
         <div id="scenes-2-sc-1-inner" class="scene-inner">
-          <img id="scenes-2-sc-1-img" class="scene-photo" data-layout-allow-overflow src="assets/barras-navidad-doble-copo-almendras-arbol.jpeg" alt="" />
+          <img id="scenes-2-sc-1-img" class="scene-photo" data-layout-allow-overflow data-layout-allow-occlusion src="assets/barras-navidad-copo-oro-arbol.jpeg" alt="" />
           <div class="vignette-top"></div>
           <div class="vignette-bottom"></div>
-          <div class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
-            <div class="pill-brand">BARU • TOPPINGS REALES</div>
-            <div class="title-main">Almendras Crocantes</div>
-            <div class="subtitle-top">Con semillas y copos</div>
+          <div id="scenes-2-sc-1-hdr" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+            <div class="pill-brand">BARU • CHOCOLATERÍA</div>
+            <div class="title-main">Copo de Nieve</div>
+            <div class="subtitle-top">Con oro comestible</div>
           </div>
 
         </div>
       </div>
-      <div id="scenes-2-sc-2" class="clip scene-slot" data-start="10.00" data-duration="1.40" data-track-index="1">
+      <div id="scenes-2-sc-2" class="clip scene-slot" data-start="9.45" data-duration="2.15" data-track-index="1">
         <div id="scenes-2-sc-2-inner" class="scene-inner">
-          <img id="scenes-2-sc-2-img" class="scene-photo" data-layout-allow-overflow src="assets/barras-navidad-arbolitos-perlas-arbol.jpeg" alt="" />
+          <img id="scenes-2-sc-2-img" class="scene-photo" data-layout-allow-overflow data-layout-allow-occlusion src="assets/barras-navidad-doble-copo-almendras-arbol.jpeg" alt="" />
           <div class="vignette-top"></div>
           <div class="vignette-bottom"></div>
-          <div class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
-            <div class="pill-brand">BARU • 6 ESTILOS ÚNICOS</div>
-            <div class="title-main">Perlas Festivas</div>
-            <div class="subtitle-top">Listas para regalar</div>
+          <div id="scenes-2-sc-2-hdr" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+            <div class="pill-brand">BARU • TOPPINGS</div>
+            <div class="title-main">Almendras Enteras</div>
+            <div class="subtitle-top">Semillas y copos</div>
           </div>
 
         </div>
       </div>
-      <div id="scenes-2-sc-3" class="clip scene-slot" data-start="11.15" data-duration="2.40" data-track-index="2">
+      <div id="scenes-2-sc-3" class="clip scene-slot" data-start="11.35" data-duration="1.95" data-track-index="2">
         <div id="scenes-2-sc-3-inner" class="scene-inner">
-          <img id="scenes-2-sc-3-img" class="scene-photo" data-layout-allow-overflow src="assets/barras-navidad-regalos-naranja-arbol.jpeg" alt="" />
+          <img id="scenes-2-sc-3-img" class="scene-photo" data-layout-allow-overflow data-layout-allow-occlusion src="assets/barras-navidad-arbolitos-perlas-arbol.jpeg" alt="" />
           <div class="vignette-top"></div>
           <div class="vignette-bottom"></div>
-          <div class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
+          <div id="scenes-2-sc-3-hdr" class="top-header" data-layout-allow-safe-zone data-layout-allow-overlap>
             <div class="pill-brand">BARU • NAVIDAD</div>
-            <div class="title-main">Naranja Confitada</div>
-            <div class="subtitle-top">6 diseños para elegir</div>
+            <div class="title-main">Perlas Festivas</div>
+            <div class="subtitle-top">Llenas de color</div>
           </div>
 
         </div>
@@ -204,14 +210,16 @@
       (function () {
         var tl = gsap.timeline({ paused: true });
 
-        function animateScene(innerId, imgId, start, dur, sFrom, sTo, xFrom, xTo, isFirst, isLast) {
+        function animateScene(innerId, imgId, hdrId, start, dur, sFrom, sTo, xFrom, xTo, isFirst, isLast) {
           var inner = document.getElementById(innerId);
           var img = document.getElementById(imgId);
-          var fade = Math.min(0.30, dur * 0.25);
+          var hdr = document.getElementById(hdrId);
+          var fade = Math.min(0.28, dur * 0.25);
 
           if (isFirst) {
             tl.set(inner, { visibility: "visible", opacity: 1 }, 0);
           } else {
+            tl.set(hdr, { autoAlpha: 1 }, 0);
             tl.set(inner, { visibility: "visible", opacity: 0 }, start);
             tl.fromTo(
               inner,
@@ -227,19 +235,26 @@
             start
           );
           if (!isLast) {
+            var hdrOut = start + dur - fade;
+            tl.fromTo(
+              hdr,
+              { autoAlpha: 1 },
+              { autoAlpha: 0, duration: 0.12, ease: "power2.in", immediateRender: false },
+              Math.max(start + 0.1, hdrOut - 0.12)
+            );
             tl.fromTo(
               inner,
               { opacity: 1 },
               { opacity: 0, duration: fade, ease: "power2.in", immediateRender: false },
-              start + dur - fade
+              hdrOut
             );
             tl.set(inner, { opacity: 0, visibility: "hidden" }, start + dur);
           }
         }
 
-        animateScene("scenes-2-sc-1-inner", "scenes-2-sc-1-img", 8.45, 1.80, 1.03, 1.10, -12, 12, false, false);
-        animateScene("scenes-2-sc-2-inner", "scenes-2-sc-2-img", 10.00, 1.40, 1.10, 1.03, 12, -12, false, false);
-        animateScene("scenes-2-sc-3-inner", "scenes-2-sc-3-img", 11.15, 2.40, 1.03, 1.10, -12, 12, false, false);
+        animateScene("scenes-2-sc-1-inner", "scenes-2-sc-1-img", "scenes-2-sc-1-hdr", 7.60, 2.10, 1.03, 1.10, -12, 12, false, false);
+        animateScene("scenes-2-sc-2-inner", "scenes-2-sc-2-img", "scenes-2-sc-2-hdr", 9.45, 2.15, 1.10, 1.03, 12, -12, false, false);
+        animateScene("scenes-2-sc-3-inner", "scenes-2-sc-3-img", "scenes-2-sc-3-hdr", 11.35, 1.95, 1.03, 1.10, -12, 12, false, false);
 
         tl.seek(0);
         window.__timelines["scenes-2"] = tl;

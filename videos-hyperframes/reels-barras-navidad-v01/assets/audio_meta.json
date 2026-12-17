@@ -1,0 +1,308 @@
+{
+  "totalDurationSec": 20.79,
+  "voice": "es-VE-SebastianNeural",
+  "rate": "+0%",
+  "voiceoverFile": "voiceover.mp3",
+  "bgmFile": "bgm.mp3",
+  "scenes": [
+    {
+      "id": "sc1_pregunta",
+      "start": 0.25,
+      "end": 3.03,
+      "audioDur": 2.28,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc2_afirmacion",
+      "start": 3.03,
+      "end": 6.113,
+      "audioDur": 2.083,
+      "gapAfter": 1.0
+    },
+    {
+      "id": "sc3_blanco",
+      "start": 6.113,
+      "end": 7.839,
+      "audioDur": 1.226,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc4_copo",
+      "start": 7.839,
+      "end": 9.693,
+      "audioDur": 1.354,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc5_almendras",
+      "start": 9.693,
+      "end": 11.581,
+      "audioDur": 1.388,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc6_perlas",
+      "start": 11.581,
+      "end": 13.296,
+      "audioDur": 1.215,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc7_coco",
+      "start": 13.296,
+      "end": 15.465,
+      "audioDur": 1.169,
+      "gapAfter": 1.0
+    },
+    {
+      "id": "sc8_beneficio",
+      "start": 15.465,
+      "end": 18.71,
+      "audioDur": 2.245,
+      "gapAfter": 1.0
+    },
+    {
+      "id": "sc9_cta",
+      "start": 18.71,
+      "end": 20.341,
+      "audioDur": 1.631,
+      "gapAfter": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Buscas",
+      "start": 0.346,
+      "end": 0.763,
+      "scene": "sc1_pregunta"
+    },
+    {
+      "word": "el",
+      "start": 0.775,
+      "end": 0.856,
+      "scene": "sc1_pregunta"
+    },
+    {
+      "word": "regalo",
+      "start": 0.867,
+      "end": 1.214,
+      "scene": "sc1_pregunta"
+    },
+    {
+      "word": "perfecto",
+      "start": 1.226,
+      "end": 1.7,
+      "scene": "sc1_pregunta"
+    },
+    {
+      "word": "esta",
+      "start": 1.712,
+      "end": 1.897,
+      "scene": "sc1_pregunta"
+    },
+    {
+      "word": "Navidad",
+      "start": 1.909,
+      "end": 2.43,
+      "scene": "sc1_pregunta"
+    },
+    {
+      "word": "Prueba",
+      "start": 3.126,
+      "end": 3.392,
+      "scene": "sc2_afirmacion"
+    },
+    {
+      "word": "nuestras",
+      "start": 3.404,
+      "end": 3.786,
+      "scene": "sc2_afirmacion"
+    },
+    {
+      "word": "barras",
+      "start": 3.798,
+      "end": 4.087,
+      "scene": "sc2_afirmacion"
+    },
+    {
+      "word": "de",
+      "start": 4.099,
+      "end": 4.179,
+      "scene": "sc2_afirmacion"
+    },
+    {
+      "word": "chocolate",
+      "start": 4.191,
+      "end": 4.7,
+      "scene": "sc2_afirmacion"
+    },
+    {
+      "word": "BARU.",
+      "start": 4.712,
+      "end": 5.013,
+      "scene": "sc2_afirmacion"
+    },
+    {
+      "word": "Blanco",
+      "start": 6.209,
+      "end": 6.603,
+      "scene": "sc3_blanco"
+    },
+    {
+      "word": "marmoleado",
+      "start": 6.614,
+      "end": 7.239,
+      "scene": "sc3_blanco"
+    },
+    {
+      "word": "Copo",
+      "start": 7.935,
+      "end": 8.201,
+      "scene": "sc4_copo"
+    },
+    {
+      "word": "de",
+      "start": 8.213,
+      "end": 8.306,
+      "scene": "sc4_copo"
+    },
+    {
+      "word": "nieve",
+      "start": 8.317,
+      "end": 8.63,
+      "scene": "sc4_copo"
+    },
+    {
+      "word": "dorado",
+      "start": 8.641,
+      "end": 9.093,
+      "scene": "sc4_copo"
+    },
+    {
+      "word": "Almendras",
+      "start": 9.789,
+      "end": 10.38,
+      "scene": "sc5_almendras"
+    },
+    {
+      "word": "enteras",
+      "start": 10.391,
+      "end": 10.981,
+      "scene": "sc5_almendras"
+    },
+    {
+      "word": "Perlas",
+      "start": 11.677,
+      "end": 12.048,
+      "scene": "sc6_perlas"
+    },
+    {
+      "word": "festivas",
+      "start": 12.059,
+      "end": 12.696,
+      "scene": "sc6_perlas"
+    },
+    {
+      "word": "Y",
+      "start": 13.392,
+      "end": 13.52,
+      "scene": "sc7_coco"
+    },
+    {
+      "word": "coco",
+      "start": 13.531,
+      "end": 13.82,
+      "scene": "sc7_coco"
+    },
+    {
+      "word": "crocante",
+      "start": 13.832,
+      "end": 14.365,
+      "scene": "sc7_coco"
+    },
+    {
+      "word": "Lo",
+      "start": 15.561,
+      "end": 15.7,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "mejor",
+      "start": 15.712,
+      "end": 15.99,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "es",
+      "start": 16.001,
+      "end": 16.105,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "que",
+      "start": 16.117,
+      "end": 16.209,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "están",
+      "start": 16.221,
+      "end": 16.487,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "listas",
+      "start": 16.499,
+      "end": 16.869,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "para",
+      "start": 16.881,
+      "end": 17.066,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "regalar",
+      "start": 17.078,
+      "end": 17.61,
+      "scene": "sc8_beneficio"
+    },
+    {
+      "word": "Pídelas",
+      "start": 18.806,
+      "end": 19.223,
+      "scene": "sc9_cta"
+    },
+    {
+      "word": "al",
+      "start": 19.235,
+      "end": 19.327,
+      "scene": "sc9_cta"
+    },
+    {
+      "word": "detal",
+      "start": 19.339,
+      "end": 19.651,
+      "scene": "sc9_cta"
+    },
+    {
+      "word": "o",
+      "start": 19.663,
+      "end": 19.721,
+      "scene": "sc9_cta"
+    },
+    {
+      "word": "al",
+      "start": 19.732,
+      "end": 19.825,
+      "scene": "sc9_cta"
+    },
+    {
+      "word": "mayor",
+      "start": 19.836,
+      "end": 20.241,
+      "scene": "sc9_cta"
+    }
+  ]
+}
