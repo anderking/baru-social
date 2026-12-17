@@ -49,6 +49,9 @@ Documento vivo con la síntesis cronológica de la marca, aprendizajes clave de 
   - Se renombró `barras-navidad-regalos-coco-arbol-02.jpeg` (como **Coco Crocante**) y `barras-navidad-blanco-marmoleado-corona-arbol-02.jpeg`, incorporando además las barras navideñas `ho-ho-ho`, `arbolito-zigzag` y `duo-arbolitos`, y ajustando la 4.ª barra a **Almendras Enteras** para evitar repetir *"crocante"*.
   - Tras 9 iteraciones (`v1 → v9`) se consolidó el estándar de locución natural (`es-VE-SebastianNeural`, `rate="+0%"`, `pitch="+0Hz"`), pausas exactas (`0.5 s` / `1.0 s`), tipografía (`30 px / 59 px / 30 px`) y tarjeta de cierre oficial (`AL DETAL Y AL MAYOR BAJO PEDIDO`, `Instagram → @baru.sweet`, `WhatsApp → 04245843331`, `Precios a tasa BCV`).
 - **Documentación reutilizable:** Se creó [`TEMPLATE_REEL_BARU.md`](./TEMPLATE_REEL_BARU.md) como plantilla maestra para próximas campañas (como cajas de Oreos de 3, 6 y 9 unidades).
+- **Nuevas piezas de barra marmoleada y guía de mensajes (16–17 dic 2026):**
+  - Se generaron las piezas `3:4` (`publicidad/barras-blanco-marmoleado-publi-con-precio.jpg` y `sin-precio.jpg`, extendiendo el fondo `9:16` a `3:4` con IA sin blur lateral) y `9:16` (`stories/story-barras-blanco-marmoleado-con-precio.jpg` y `sin-precio.jpg`), corrigiendo `render-ad.ps1` para `ffmpeg` en PowerShell.
+  - Se creó [`MENSAJES_Y_RESPUESTAS.md`](./MENSAJES_Y_RESPUESTAS.md) con guiones para WhatsApp, comentarios/DM de Instagram y Meta Ads, más [`GEMINI.md`](./GEMINI.md) para compatibilidad directa entre cuentas y agentes.
 
 ---
 

@@ -5,7 +5,7 @@ Reglas fijas de marca, vocabulario y archivos para todo trabajo dentro de este p
 ## 1. Identidad de Marca
 - **Nombre comercial:** BARU (`@baru.sweet`)
 - **Eslogan oficial:** `PASTELERÍA · CHOCOLATERÍA · REPOSTERÍA CREATIVA`
-- **Ubicación y cobertura:** Barquisimeto y Cabudare (Estado Lara, Venezuela) · Sin tienda física, con delivery cotizado según zona. Barras de chocolate al detal listas para entrega inmediata; tortas y lotes grandes bajo pedido.
+- **Ubicación y cobertura:** Barquisimeto y Cabudare (Estado Lara, Venezuela) · Delivery cotizado según zona (no mencionar *"no tenemos tienda física"* de entrada; solo aclararlo si el cliente pregunta por ubicación). Barras de chocolate al detal listas para entrega inmediata; tortas y lotes grandes bajo pedido.
 - **WhatsApp oficial (enlace para Metricool / Facebook / bio):** `https://wa.link/wsay3l`
 - **Teléfono comercial (stickers / etiquetas):** `04245843331`
 - **Moneda y pagos:** Precios referenciados a **tasa BCV**. Pedidos agendados con anticipación requieren **50% de abono** para iniciar producción.
