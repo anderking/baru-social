@@ -255,20 +255,26 @@ Para pedidos al detal contamos con entrega inmediata, y los encargos por lote ag
 
 ---
 
-## 7. Datos de Pago Móvil *(para copiar y pegar directo en el banco)*
+## 7. Datos de Pago Móvil *(saludo + valores directos: Teléfono · Cédula · Código)*
 
-**Orden de cada bloque:** Teléfono · Cédula · Código del banco (todos los pagos a **tasa BCV**).
-
-### A. Opción Banesco (`0134`)
+### A. Opción 1 — Banesco (`0134`)
 ```text
+¡Hola! 😊 Por aquí te dejo nuestros datos de Pago Móvil (Banesco) para el anticipo del 50% a tasa BCV:
+
 04245843331
 30420243
 0134
+
+Apenas realices el pago, nos envías el capture por aquí para dejarte agendada oficialmente ✨🍫
 ```
 
-### B. Opción Banplus (`0174`)
+### B. Opción 2 — Banplus (`0174`)
 ```text
+¡Hola! 😊 Por aquí te dejo nuestros datos de Pago Móvil (Banplus) para el anticipo del 50% a tasa BCV:
+
 04245843331
 30420243
 0174
+
+Apenas realices el pago, nos envías el capture por aquí para dejarte agendada oficialmente ✨🍫
 ```
