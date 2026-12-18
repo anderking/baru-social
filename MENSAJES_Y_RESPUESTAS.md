@@ -21,7 +21,7 @@ Guía rápida de mensajes probados para copiar, pegar y adaptar en **WhatsApp**,
 Preparamos todo 100% fresco en Barquisimeto y Cabudare con delivery cotizado según tu zona (precios a tasa BCV) 🍫🎂
 
 Actualmente puedes pedirnos:
-🍫 Barras de chocolate navideñas (Al detal: $3 c/u · Promo: 2 x $5 · Al mayor por lotes desde 10 unidades: $2,35 c/u)
+🍫 Barras de chocolate (Al detal: $3 c/u · Promo: 2 x $5 · Al mayor por lotes desde 10 unidades: $2,35 c/u)
 🎄 Oreos navideñas bañadas en chocolate (Individual en bolsita de celofán: $1,50 · Caja de 3: $5 · Caja de 6: $9 · Caja de 9: $13,50)
 🎂 Tortas personalizadas y porciones (Chocolate con arequipe, Samba, brownie de pistacho y más)
 🍪 Brownies, brookies y mesas de dulces
@@ -42,7 +42,7 @@ Para ayudarte rapidito, cuéntame:
 
 Actualmente no contamos con tienda física, pero realizamos entregas en Barquisimeto y Cabudare con servicio de delivery cotizado según tu zona 🛵✨
 
-Todas nuestras barras de chocolate están disponibles para entrega inmediata en promoción 2 x $5 y una en $3 (tasa BCV), y vienen selladas listas para regalar 🎄🍫
+Todas nuestras barras de chocolate están disponibles para entrega inmediata en promoción 2 x $5 y una en $3 (tasa BCV), y vienen selladas listas para entregar 🎄🍫
 
 Si prefieres, puedes escribirnos directo por WhatsApp aquí 👉 https://wa.link/wsay3l
 ```
@@ -53,7 +53,7 @@ Si prefieres, puedes escribirnos directo por WhatsApp aquí 👉 https://wa.link
 
 ### A. Solo Barras de Chocolate *(detal y por lotes)*
 ```text
-¡Hola! 😊 Por aquí te paso los detalles de nuestras barras de chocolate navideñas (todos los precios a tasa BCV):
+¡Hola! 😊 Por aquí te paso los detalles de nuestras barras de chocolate (todos los precios a tasa BCV):
 
 🍫 Al detal (listas para entrega inmediata):
 • 1 barra: $3
@@ -73,7 +73,7 @@ Vienen decoradas y selladas individualmente en sus bolsitas listas para entregar
 **Referencia rápida:** Miden **`8 × 16 cm`**. Al detal salen en bolsita transparente sellada con sticker de BARU; en pedidos al mayor salen organizadas en caja con tarjeta de regalo (o tarjetitas por barra si lo piden).
 
 ```text
-Las barras de chocolate vienen selladas individualmente en su bolsita transparente con el sticker de BARU, listas para regalar ✨🍫 (miden 8×16 cm).
+Las barras de chocolate vienen selladas individualmente en su bolsita transparente con el sticker de BARU, listas para entregar ✨🍫 (miden 8×16 cm).
 
 Por unidad no incluyen tarjeta impresa, pero bajo pedido sí podemos personalizar un mensaje corto o diseño directamente en el chocolate (como *"Feliz Navidad"*, un nombre corto o motivo especial) 🎄
 
@@ -102,7 +102,7 @@ En pedidos al mayor o por lotes las adaptamos súper bien para regalar a cliente
 
 **Variación 3 — Cálida y enfocada en regalo / intercambio:**
 ```text
-¡Claro! Por unidad vienen en su bolsita sellada con el sticker de BARU, listas para regalar ✨🍫 De momento la presentación individual no trae tarjeta impresa, pero bajo pedido podemos personalizar un diseño o frase corta directo en el chocolate (como *"Feliz Navidad"* o un nombre especial) 🎄
+¡Claro! Por unidad vienen en su bolsita sellada con el sticker de BARU, listas para entregar ✨🍫 De momento la presentación individual no trae tarjeta impresa, pero bajo pedido podemos personalizar un diseño o frase corta directo en el chocolate (como *"Feliz Navidad"* o un nombre especial) 🎄
 
 Y si encargas al mayor, te las preparamos ordenadas en una caja con su tarjeta de regalo incluida — o con tarjetitas por barra si deseas entregarlas una por una 🎁
 
@@ -111,7 +111,7 @@ Cuéntame, ¿cuántas barras te gustaría encargar y para cuándo las necesitas?
 
 ### C. Solo Oreos Bañadas en Chocolate *(cajas y al mayor)*
 ```text
-¡Hola! 😊 Y aquí te dejo la info de nuestras Oreos navideñas bañadas en chocolate (precios a tasa BCV):
+¡Hola! 😊 Aquí te dejo la info de nuestras Oreos navideñas bañadas en chocolate (precios a tasa BCV):
 
 🎁 Precios al detal por caja:
 • Caja de 3: $5
@@ -188,7 +188,7 @@ Cuéntame cuál prefieres y para qué fecha exacta las necesitas para apartar tu
 
 ### A. Comentario en Barras de Chocolate *("Precio")* — Variante 1
 ```text
-¡Hola! 😊 Nuestras barras de chocolate navideñas están en $3 c/u o promo 2 x $5 al detal (entrega inmediata, tasa BCV), y manejamos precio especial al mayor a partir de 10 unidades 🍫🎄 Escríbenos al DM o al WhatsApp en nuestra bio para cotizar tu pedido.
+¡Hola! 😊 Nuestras barras de chocolate están en $3 c/u o promo 2 x $5 al detal (entrega inmediata, tasa BCV), y manejamos precio especial al mayor a partir de 10 unidades 🍫🎄 Escríbenos al DM o al WhatsApp en nuestra bio para cotizar tu pedido.
 ```
 
 ### B. Comentario en Barras de Chocolate *("Precio")* — Variante 2 *(para evitar repetir texto)*
@@ -203,7 +203,7 @@ Cuéntame cuál prefieres y para qué fecha exacta las necesitas para apartar tu
 
 ### D. Comentario en Oreos Navideñas *(preguntando por una cantidad específica, ej. 20 cajas)*
 ```text
-¡Hola! 😊 Para [CANTIDAD] cajitas navideñas (presentación de 3 Oreos bañadas en chocolate, con marshmallows, visor y lacito) manejamos precio especial al mayor a tasa BCV 🎄✨ Escríbenos al DM o al enlace de WhatsApp en nuestra bio para pasarte la cotización exacta y coordinar la fecha de entrega.
+¡Hola! 😊 Para [CANTIDAD] cajitas navideñas (presentación de 3 Oreos bañadas en chocolate, con marshmallows, visor y lacito) manejamos precio especial al mayor a tasa BCV, y también contamos con presentación individual en papel celofán 🎄✨ Escríbenos al DM o al enlace de WhatsApp en nuestra bio para pasarte la cotización exacta y coordinar la fecha de entrega.
 ```
 
 ### E. Comentario corto cuando SÍ se le pudo enviar DM
@@ -251,59 +251,4 @@ Realizamos entregas en Barquisimeto y Cabudare 📍
 Para pedidos al detal contamos con entrega inmediata, y los encargos por lote agendados se confirman con el 50% de abono a tasa BCV. Contamos con delivery cotizado según tu zona 🛵✨
 
 ¿Para qué fecha las necesitas y en qué zona estarías ubicado(a)?
-```
-
----
-
-## 7. Posts para Redes Sociales — Reel de Oreos Navideñas (`reels-oreos-navidad-v01`)
-
-> **Notas clave de esta campaña:**
-> - Las **3 cajas de regalo** (3, 6 y 9 unidades) vienen **acompañadas de deliciosos marshmallows**.
-> - La **bolsita individual** viene únicamente con la Oreo en bolsita navideña (**sin marshmallows**).
-> - Se manejan ventas **al detal y al mayor bajo pedido**, y se invita a **consultar disponibilidad** por si hay unidades listas para **entrega inmediata** o si se agendan bajo pedido (con **50% de abono**, precios a **tasa BCV**).
-
-### A. Propuesta 1 — Instagram Reels *(sin URL clicable; dirige al DM o link en la bio)*
-```text
-¿Te provoca un bocado crujiente esta Navidad? 🎄✨
-
-Nuestras Oreos bañadas en chocolate BARU vienen decoradas a mano con temática navideña, listas para regalar o compartir en mesa 🍫🎁
-
-Elige tu presentación favorita:
-✨ Caja de regalo de 3 unidades
-✨ Caja de regalo de 6 unidades
-✨ Caja de regalo de 9 unidades
-👉 Las tres cajas vienen acompañadas de deliciosos marshmallows 🤍
-
-🎀 También disponibles en bolsitas individuales navideñas (presentación individual en bolsita sellada, sin marshmallows).
-
-📌 Disponibles al detal y al mayor bajo pedido (agendamos con el 50% de abono · precios a tasa BCV).
-⚡ ¿Las necesitas para hoy? Pregúntanos por la disponibilidad del momento para confirmar si tenemos listas para entrega inmediata; si no, ¡con gusto las preparamos bajo pedido para tu fecha!
-🛵 Entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona.
-
-Escríbenos al DM o toca el enlace de WhatsApp en nuestra bio (@baru.sweet) para apartar las tuyas 📲💚
-
-#Barquisimeto #Cabudare #DulcesBarquisimeto #RegalosBarquisimeto #BARUSweet #OreosNavideñas #PostresBarquisimeto #Chocolateria
-```
-
-### B. Propuesta 2 — Facebook / Metricool *(con enlace directo a WhatsApp)*
-```text
-¿Te provoca un bocado crujiente esta Navidad? 🎄✨
-
-Sorprende con nuestras Oreos bañadas en chocolate BARU, decoradas a mano con temática navideña y listas para regalar 🍫🎁
-
-Encuéntralas en:
-✨ Caja de regalo de 3 unidades
-✨ Caja de regalo de 6 unidades
-✨ Caja de regalo de 9 unidades
-👉 Las tres cajas vienen acompañadas de deliciosos marshmallows 🤍
-
-🎀 También disponibles en bolsitas individuales navideñas (presentación individual en bolsita sellada, sin marshmallows).
-
-📌 Disponibles al detal y al mayor bajo pedido (50% de abono para agendar · precios a tasa BCV).
-⚡ ¿Las buscas para entrega inmediata? Consúltanos disponibilidad para ver si tenemos listas al momento, o con gusto las trabajamos bajo pedido para la fecha que necesites.
-🛵 Entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona.
-
-Haz tu pedido o consulta disponibilidad por WhatsApp aquí 👉 https://wa.link/wsay3l
-
-#Barquisimeto #Cabudare #DulcesBarquisimeto #RegalosBarquisimeto #BARUSweet #OreosNavideñas #PostresBarquisimeto #Chocolateria
 ```
