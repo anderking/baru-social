@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: transparent;
+        font-family: "Montserrat", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        background: transparent;
+      }
+      #hl-container {
+        position: absolute;
+        left: 96px;
+        top: 1065px;
+        width: 688px;
+        height: 175px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: visible;
+      }
+      .hl-group {
+        position: absolute;
+        left: 0;
+        right: 0;
+        display: inline-flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 6px 10px;
+        padding: 14px 24px;
+        border-radius: 18px;
+        background: rgba(26, 14, 9, 0.84);
+        border: 1.5px solid rgba(239, 232, 222, 0.24);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.50);
+        opacity: 0;
+        visibility: hidden;
+      }
+      .hl-word {
+        position: relative;
+        display: inline-block;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        line-height: 1.18;
+        letter-spacing: -0.01em;
+        color: #FAF3EC;
+        padding: 3px 10px;
+        border-radius: 9px;
+      }
+      .hl-word-bg {
+        position: absolute;
+        inset: 0;
+        background: #E5A952;
+        border-radius: 9px;
+        opacity: 0;
+        z-index: 0;
+      }
+      .hl-word-text {
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="captions"
+      data-start="0"
+      data-duration="22.39"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div
+        id="hl-container"
+        class="clip"
+        data-start="0"
+        data-duration="22.39"
+        data-track-index="0"
+      ></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      (function () {
+        var _fitCanvas = document.createElement("canvas");
+        var _fitCtx = _fitCanvas.getContext("2d");
+        function fitFontSize(text, baseFontSize, fontWeight, fontFamily, maxWidth) {
+          var size = baseFontSize;
+          var minSize = 32;
+          while (size > minSize) {
+            _fitCtx.font = fontWeight + " " + size + "px " + fontFamily;
+            if (_fitCtx.measureText(text).width <= maxWidth) return size;
+            size -= 2;
+          }
+          return minSize;
+        }
+
+        var WORDS = [{"text": "Antojo", "start": 0.346, "end": 0.844}, {"text": "dulce", "start": 0.856, "end": 1.191}, {"text": "hoy", "start": 1.203, "end": 1.481}, {"text": "En", "start": 2.275, "end": 2.461}, {"text": "Baru", "start": 2.472, "end": 2.681}, {"text": "sacamos", "start": 2.692, "end": 3.143}, {"text": "tanda", "start": 3.155, "end": 3.41}, {"text": "fresca", "start": 3.421, "end": 3.838}, {"text": "torta", "start": 4.116, "end": 4.405}, {"text": "rellena", "start": 4.417, "end": 4.764}, {"text": "de", "start": 4.775, "end": 4.891}, {"text": "chocolate", "start": 4.903, "end": 5.412}, {"text": "con", "start": 5.424, "end": 5.586}, {"text": "arequipe", "start": 5.597, "end": 6.118}, {"text": "Chocolate", "start": 6.814, "end": 7.335}, {"text": "con", "start": 7.347, "end": 7.497}, {"text": "café", "start": 7.509, "end": 7.902}, {"text": "Y", "start": 8.598, "end": 8.737}, {"text": "chocolate", "start": 8.749, "end": 9.258}, {"text": "con", "start": 9.27, "end": 9.432}, {"text": "Samba", "start": 9.443, "end": 9.86}, {"text": "En", "start": 10.956, "end": 11.13}, {"text": "versión", "start": 11.141, "end": 11.547}, {"text": "brownie", "start": 11.558, "end": 11.998}, {"text": "pistacho", "start": 12.253, "end": 12.831}, {"text": "Y", "start": 13.527, "end": 13.655}, {"text": "brownie", "start": 13.666, "end": 14.037}, {"text": "de", "start": 14.048, "end": 14.152}, {"text": "Samba", "start": 14.164, "end": 14.592}, {"text": "Lo", "start": 15.688, "end": 15.827}, {"text": "mejor", "start": 15.839, "end": 16.117}, {"text": "es", "start": 16.128, "end": 16.232}, {"text": "que", "start": 16.244, "end": 16.336}, {"text": "están", "start": 16.348, "end": 16.614}, {"text": "listas", "start": 16.626, "end": 16.996}, {"text": "para", "start": 17.008, "end": 17.17}, {"text": "entrega", "start": 17.181, "end": 17.552}, {"text": "inmediata", "start": 17.563, "end": 18.084}, {"text": "hoy", "start": 18.096, "end": 18.269}, {"text": "mismo", "start": 18.281, "end": 18.686}, {"text": "Aparta", "start": 19.782, "end": 20.222}, {"text": "tu", "start": 20.234, "end": 20.338}, {"text": "porción", "start": 20.349, "end": 20.743}, {"text": "antes", "start": 20.755, "end": 21.055}, {"text": "de", "start": 21.067, "end": 21.148}, {"text": "que", "start": 21.16, "end": 21.264}, {"text": "se", "start": 21.275, "end": 21.379}, {"text": "agoten", "start": 21.391, "end": 21.842}];
+        var RAW_GROUPS = [[0, 2], [3, 6], [7, 10], [11, 13], [14, 16], [17, 20], [21, 24], [25, 28], [29, 32], [33, 36], [37, 39], [40, 43], [44, 47]];
+
+        var GROUPS = RAW_GROUPS.map(function (pair, gi) {
+          var ws = pair[0];
+          var we = pair[1];
+          var nextStart = gi + 1 < RAW_GROUPS.length ? WORDS[RAW_GROUPS[gi + 1][0]].start : 22.39;
+          var rawEnd = WORDS[we].end + 0.35;
+          var gEnd = Math.min(rawEnd, nextStart - 0.04, 22.39);
+          if (gEnd <= WORDS[ws].start + 0.15) {
+            gEnd = Math.min(nextStart - 0.01, WORDS[ws].start + 0.25);
+          }
+          return { wordStart: ws, wordEnd: we, start: WORDS[ws].start, end: gEnd };
+        });
+
+        var container = document.getElementById("hl-container");
+        var tl = gsap.timeline({ paused: true });
+
+        if (GROUPS.length === 0) {
+          tl.to({}, { duration: 22.39 }, 0);
+        }
+
+        GROUPS.forEach(function (g, gi) {
+          var groupWords = WORDS.slice(g.wordStart, g.wordEnd + 1);
+          var grp = document.createElement("div");
+          grp.className = "hl-group";
+          grp.id = "hl-grp-" + gi;
+
+          var groupText = groupWords.map(function (w) { return w.text.toUpperCase(); }).join(" ");
+          var computedSize = fitFontSize(groupText, 40, "800", "Montserrat", 610);
+
+          groupWords.forEach(function (w, i) {
+            var wi = g.wordStart + i;
+            var wordEl = document.createElement("span");
+            wordEl.className = "hl-word";
+            wordEl.id = "hl-w-" + wi;
+            wordEl.style.fontSize = computedSize + "px";
+
+            var bgEl = document.createElement("span");
+            bgEl.className = "hl-word-bg";
+            bgEl.id = "hl-bg-" + wi;
+
+            var textEl = document.createElement("span");
+            textEl.className = "hl-word-text";
+            textEl.id = "hl-txt-" + wi;
+            textEl.textContent = w.text.toUpperCase();
+
+            wordEl.appendChild(bgEl);
+            wordEl.appendChild(textEl);
+            grp.appendChild(wordEl);
+          });
+
+          container.appendChild(grp);
+
+          tl.set(grp, { visibility: "visible" }, g.start);
+          tl.fromTo(
+            grp,
+            { opacity: 0 },
+            { opacity: 1, duration: 0.1, ease: "power2.out" },
+            g.start
+          );
+
+          groupWords.forEach(function (w, i) {
+            var wi = g.wordStart + i;
+            var bgEl = document.getElementById("hl-bg-" + wi);
+            var txtEl = document.getElementById("hl-txt-" + wi);
+            var wDur = Math.max(0.08, w.end - w.start);
+            var wOut = Math.min(w.end, g.end - 0.04);
+
+            tl.set(bgEl, { opacity: 0, scaleX: 0.2 }, g.start);
+            tl.set(txtEl, { color: "#FAF3EC" }, g.start);
+            tl.set(bgEl, { opacity: 1, scaleX: 1 }, w.start);
+            tl.set(txtEl, { color: "#2A140C" }, w.start);
+            if (wOut > w.start + 0.04) {
+              tl.set(bgEl, { opacity: 0, scaleX: 0.2 }, wOut);
+              tl.set(txtEl, { color: "#FAF3EC" }, wOut);
+            }
+          });
+
+          var hideAt = Math.max(g.start + 0.12, g.end - 0.1);
+          tl.fromTo(
+            grp,
+            { opacity: 1 },
+            { opacity: 0, duration: 0.1, ease: "power2.in", immediateRender: false },
+            hideAt
+          );
+          tl.set(grp, { opacity: 0, visibility: "hidden" }, g.end);
+        });
+
+        tl.seek(0);
+        window.__timelines["captions"] = tl;
+      })();
+    </script>
+  </body>
+</html>

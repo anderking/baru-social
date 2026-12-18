@@ -1,0 +1,348 @@
+{
+  "totalDurationSec": 22.39,
+  "voice": "es-VE-SebastianNeural",
+  "rate": "+0%",
+  "voiceoverFile": "voiceover.mp3",
+  "bgmFile": "bgm.mp3",
+  "scenes": [
+    {
+      "id": "sc1_arequipe",
+      "start": 0.25,
+      "end": 6.718,
+      "audioDur": 5.968,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc2_cafe",
+      "start": 6.718,
+      "end": 8.502,
+      "audioDur": 1.284,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc3_samba",
+      "start": 8.502,
+      "end": 10.86,
+      "audioDur": 1.458,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "sc4_pistacho",
+      "start": 10.86,
+      "end": 13.431,
+      "audioDur": 2.071,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc5_brownie_samba",
+      "start": 13.431,
+      "end": 15.592,
+      "audioDur": 1.261,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "sc6_beneficio",
+      "start": 15.592,
+      "end": 19.686,
+      "audioDur": 3.194,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "sc7_cta",
+      "start": 19.686,
+      "end": 21.942,
+      "audioDur": 2.256,
+      "gapAfter": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Antojo",
+      "start": 0.346,
+      "end": 0.844,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "dulce",
+      "start": 0.856,
+      "end": 1.191,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "hoy",
+      "start": 1.203,
+      "end": 1.481,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "En",
+      "start": 2.275,
+      "end": 2.461,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "Baru",
+      "start": 2.472,
+      "end": 2.681,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "sacamos",
+      "start": 2.692,
+      "end": 3.143,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "tanda",
+      "start": 3.155,
+      "end": 3.41,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "fresca",
+      "start": 3.421,
+      "end": 3.838,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "torta",
+      "start": 4.116,
+      "end": 4.405,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "rellena",
+      "start": 4.417,
+      "end": 4.764,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "de",
+      "start": 4.775,
+      "end": 4.891,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "chocolate",
+      "start": 4.903,
+      "end": 5.412,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "con",
+      "start": 5.424,
+      "end": 5.586,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "arequipe",
+      "start": 5.597,
+      "end": 6.118,
+      "scene": "sc1_arequipe"
+    },
+    {
+      "word": "Chocolate",
+      "start": 6.814,
+      "end": 7.335,
+      "scene": "sc2_cafe"
+    },
+    {
+      "word": "con",
+      "start": 7.347,
+      "end": 7.497,
+      "scene": "sc2_cafe"
+    },
+    {
+      "word": "café",
+      "start": 7.509,
+      "end": 7.902,
+      "scene": "sc2_cafe"
+    },
+    {
+      "word": "Y",
+      "start": 8.598,
+      "end": 8.737,
+      "scene": "sc3_samba"
+    },
+    {
+      "word": "chocolate",
+      "start": 8.749,
+      "end": 9.258,
+      "scene": "sc3_samba"
+    },
+    {
+      "word": "con",
+      "start": 9.27,
+      "end": 9.432,
+      "scene": "sc3_samba"
+    },
+    {
+      "word": "Samba",
+      "start": 9.443,
+      "end": 9.86,
+      "scene": "sc3_samba"
+    },
+    {
+      "word": "En",
+      "start": 10.956,
+      "end": 11.13,
+      "scene": "sc4_pistacho"
+    },
+    {
+      "word": "versión",
+      "start": 11.141,
+      "end": 11.547,
+      "scene": "sc4_pistacho"
+    },
+    {
+      "word": "brownie",
+      "start": 11.558,
+      "end": 11.998,
+      "scene": "sc4_pistacho"
+    },
+    {
+      "word": "pistacho",
+      "start": 12.253,
+      "end": 12.831,
+      "scene": "sc4_pistacho"
+    },
+    {
+      "word": "Y",
+      "start": 13.527,
+      "end": 13.655,
+      "scene": "sc5_brownie_samba"
+    },
+    {
+      "word": "brownie",
+      "start": 13.666,
+      "end": 14.037,
+      "scene": "sc5_brownie_samba"
+    },
+    {
+      "word": "de",
+      "start": 14.048,
+      "end": 14.152,
+      "scene": "sc5_brownie_samba"
+    },
+    {
+      "word": "Samba",
+      "start": 14.164,
+      "end": 14.592,
+      "scene": "sc5_brownie_samba"
+    },
+    {
+      "word": "Lo",
+      "start": 15.688,
+      "end": 15.827,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "mejor",
+      "start": 15.839,
+      "end": 16.117,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "es",
+      "start": 16.128,
+      "end": 16.232,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "que",
+      "start": 16.244,
+      "end": 16.336,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "están",
+      "start": 16.348,
+      "end": 16.614,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "listas",
+      "start": 16.626,
+      "end": 16.996,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "para",
+      "start": 17.008,
+      "end": 17.17,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "entrega",
+      "start": 17.181,
+      "end": 17.552,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "inmediata",
+      "start": 17.563,
+      "end": 18.084,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "hoy",
+      "start": 18.096,
+      "end": 18.269,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "mismo",
+      "start": 18.281,
+      "end": 18.686,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "Aparta",
+      "start": 19.782,
+      "end": 20.222,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "tu",
+      "start": 20.234,
+      "end": 20.338,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "porción",
+      "start": 20.349,
+      "end": 20.743,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "antes",
+      "start": 20.755,
+      "end": 21.055,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "de",
+      "start": 21.067,
+      "end": 21.148,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "que",
+      "start": 21.16,
+      "end": 21.264,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "se",
+      "start": 21.275,
+      "end": 21.379,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "agoten",
+      "start": 21.391,
+      "end": 21.842,
+      "scene": "sc7_cta"
+    }
+  ]
+}

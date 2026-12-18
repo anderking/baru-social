@@ -1,0 +1,450 @@
+{
+  "totalDurationSec": 28.12,
+  "voice": "es-VE-SebastianNeural",
+  "rate": "+0%",
+  "voiceoverFile": "voiceover.mp3",
+  "bgmFile": "bgm.mp3",
+  "scenes": [
+    {
+      "id": "sc1_gancho",
+      "start": 0.25,
+      "end": 3.192,
+      "audioDur": 2.442,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc2_producto",
+      "start": 3.192,
+      "end": 8.791,
+      "audioDur": 4.699,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "sc3_caja3",
+      "start": 8.791,
+      "end": 13.226,
+      "audioDur": 3.935,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc4_caja6",
+      "start": 13.226,
+      "end": 17.626,
+      "audioDur": 3.9,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "sc5_caja9",
+      "start": 17.626,
+      "end": 21.894,
+      "audioDur": 3.368,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "sc6_beneficio",
+      "start": 21.894,
+      "end": 25.838,
+      "audioDur": 3.044,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "sc7_cta",
+      "start": 25.838,
+      "end": 27.666,
+      "audioDur": 1.828,
+      "gapAfter": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Te",
+      "start": 0.346,
+      "end": 0.462,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "provoca",
+      "start": 0.474,
+      "end": 0.867,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "un",
+      "start": 0.879,
+      "end": 0.983,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "bocado",
+      "start": 0.994,
+      "end": 1.353,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "crujiente",
+      "start": 1.365,
+      "end": 1.851,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "esta",
+      "start": 1.863,
+      "end": 2.059,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "Navidad",
+      "start": 2.071,
+      "end": 2.592,
+      "scene": "sc1_gancho"
+    },
+    {
+      "word": "Descubre",
+      "start": 3.288,
+      "end": 3.751,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "nuestras",
+      "start": 3.763,
+      "end": 4.145,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "Oreos",
+      "start": 4.156,
+      "end": 4.434,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "bañadas",
+      "start": 4.446,
+      "end": 4.897,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "en",
+      "start": 4.909,
+      "end": 5.001,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "chocolate",
+      "start": 5.013,
+      "end": 5.487,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "BARU,",
+      "start": 5.499,
+      "end": 5.777,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "decoradas",
+      "start": 6.054,
+      "end": 6.552,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "con",
+      "start": 6.564,
+      "end": 6.726,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "temática",
+      "start": 6.737,
+      "end": 7.212,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "navideña.",
+      "start": 7.224,
+      "end": 7.791,
+      "scene": "sc2_producto"
+    },
+    {
+      "word": "Llévate",
+      "start": 8.887,
+      "end": 9.292,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "la",
+      "start": 9.304,
+      "end": 9.397,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "caja",
+      "start": 9.408,
+      "end": 9.674,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "de",
+      "start": 9.686,
+      "end": 9.813,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "tres",
+      "start": 9.825,
+      "end": 10.056,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "unidades",
+      "start": 10.068,
+      "end": 10.542,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "acompañada",
+      "start": 10.554,
+      "end": 11.133,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "de",
+      "start": 11.144,
+      "end": 11.248,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "deliciosos",
+      "start": 11.26,
+      "end": 11.897,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "marshmallows.",
+      "start": 11.908,
+      "end": 12.626,
+      "scene": "sc3_caja3"
+    },
+    {
+      "word": "Sube",
+      "start": 13.322,
+      "end": 13.635,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "de",
+      "start": 13.646,
+      "end": 13.751,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "nivel",
+      "start": 13.762,
+      "end": 14.051,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "con",
+      "start": 14.063,
+      "end": 14.202,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "la",
+      "start": 14.214,
+      "end": 14.283,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "presentación",
+      "start": 14.295,
+      "end": 14.885,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "de",
+      "start": 14.896,
+      "end": 14.966,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "seis",
+      "start": 14.977,
+      "end": 15.325,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "llena",
+      "start": 15.544,
+      "end": 15.799,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "de",
+      "start": 15.811,
+      "end": 15.915,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "detalles",
+      "start": 15.926,
+      "end": 16.366,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "festivos",
+      "start": 16.378,
+      "end": 17.026,
+      "scene": "sc4_caja6"
+    },
+    {
+      "word": "Y",
+      "start": 17.722,
+      "end": 17.85,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "para",
+      "start": 17.861,
+      "end": 18.081,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "lucirte",
+      "start": 18.093,
+      "end": 18.509,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "en",
+      "start": 18.521,
+      "end": 18.602,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "grande",
+      "start": 18.614,
+      "end": 18.961,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "nuestra",
+      "start": 19.215,
+      "end": 19.528,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "caja",
+      "start": 19.539,
+      "end": 19.829,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "de",
+      "start": 19.84,
+      "end": 19.944,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "nueve",
+      "start": 19.956,
+      "end": 20.222,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "unidades",
+      "start": 20.234,
+      "end": 20.894,
+      "scene": "sc5_caja9"
+    },
+    {
+      "word": "También",
+      "start": 21.99,
+      "end": 22.361,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "en",
+      "start": 22.372,
+      "end": 22.465,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "bolsita",
+      "start": 22.476,
+      "end": 22.87,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "individual",
+      "start": 22.882,
+      "end": 23.402,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "listas",
+      "start": 23.692,
+      "end": 24.085,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "para",
+      "start": 24.097,
+      "end": 24.294,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "regalar",
+      "start": 24.305,
+      "end": 24.838,
+      "scene": "sc6_beneficio"
+    },
+    {
+      "word": "Haz",
+      "start": 25.934,
+      "end": 26.119,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "tu",
+      "start": 26.131,
+      "end": 26.235,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "pedido",
+      "start": 26.247,
+      "end": 26.559,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "al",
+      "start": 26.571,
+      "end": 26.64,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "detal",
+      "start": 26.652,
+      "end": 26.964,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "o",
+      "start": 26.976,
+      "end": 27.034,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "al",
+      "start": 27.045,
+      "end": 27.138,
+      "scene": "sc7_cta"
+    },
+    {
+      "word": "mayor",
+      "start": 27.15,
+      "end": 27.566,
+      "scene": "sc7_cta"
+    }
+  ]
+}

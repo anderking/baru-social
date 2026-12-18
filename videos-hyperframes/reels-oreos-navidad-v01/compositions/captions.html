@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: transparent;
+        font-family: "Montserrat", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        background: transparent;
+      }
+      #hl-container {
+        position: absolute;
+        left: 96px;
+        top: 1065px;
+        width: 688px;
+        height: 175px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: visible;
+      }
+      .hl-group {
+        position: absolute;
+        left: 0;
+        right: 0;
+        display: inline-flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 6px 10px;
+        padding: 14px 24px;
+        border-radius: 18px;
+        background: rgba(26, 14, 9, 0.84);
+        border: 1.5px solid rgba(239, 232, 222, 0.24);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.50);
+        opacity: 0;
+        visibility: hidden;
+      }
+      .hl-word {
+        position: relative;
+        display: inline-block;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        line-height: 1.18;
+        letter-spacing: -0.01em;
+        color: #FAF3EC;
+        padding: 3px 10px;
+        border-radius: 9px;
+      }
+      .hl-word-bg {
+        position: absolute;
+        inset: 0;
+        background: #E5A952;
+        border-radius: 9px;
+        opacity: 0;
+        z-index: 0;
+      }
+      .hl-word-text {
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="captions"
+      data-start="0"
+      data-duration="28.12"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div
+        id="hl-container"
+        class="clip"
+        data-start="0"
+        data-duration="28.12"
+        data-track-index="0"
+      ></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      (function () {
+        var _fitCanvas = document.createElement("canvas");
+        var _fitCtx = _fitCanvas.getContext("2d");
+        function fitFontSize(text, baseFontSize, fontWeight, fontFamily, maxWidth) {
+          var size = baseFontSize;
+          var minSize = 32;
+          while (size > minSize) {
+            _fitCtx.font = fontWeight + " " + size + "px " + fontFamily;
+            if (_fitCtx.measureText(text).width <= maxWidth) return size;
+            size -= 2;
+          }
+          return minSize;
+        }
+
+        var WORDS = [{"text": "Te", "start": 0.346, "end": 0.462}, {"text": "provoca", "start": 0.474, "end": 0.867}, {"text": "un", "start": 0.879, "end": 0.983}, {"text": "bocado", "start": 0.994, "end": 1.353}, {"text": "crujiente", "start": 1.365, "end": 1.851}, {"text": "esta", "start": 1.863, "end": 2.059}, {"text": "Navidad", "start": 2.071, "end": 2.592}, {"text": "Descubre", "start": 3.288, "end": 3.751}, {"text": "nuestras", "start": 3.763, "end": 4.145}, {"text": "Oreos", "start": 4.156, "end": 4.434}, {"text": "bañadas", "start": 4.446, "end": 4.897}, {"text": "en", "start": 4.909, "end": 5.001}, {"text": "chocolate", "start": 5.013, "end": 5.487}, {"text": "BARU,", "start": 5.499, "end": 5.777}, {"text": "decoradas", "start": 6.054, "end": 6.552}, {"text": "con", "start": 6.564, "end": 6.726}, {"text": "temática", "start": 6.737, "end": 7.212}, {"text": "navideña.", "start": 7.224, "end": 7.791}, {"text": "Llévate", "start": 8.887, "end": 9.292}, {"text": "la", "start": 9.304, "end": 9.397}, {"text": "caja", "start": 9.408, "end": 9.674}, {"text": "de", "start": 9.686, "end": 9.813}, {"text": "tres", "start": 9.825, "end": 10.056}, {"text": "unidades", "start": 10.068, "end": 10.542}, {"text": "acompañada", "start": 10.554, "end": 11.133}, {"text": "de", "start": 11.144, "end": 11.248}, {"text": "deliciosos", "start": 11.26, "end": 11.897}, {"text": "marshmallows.", "start": 11.908, "end": 12.626}, {"text": "Sube", "start": 13.322, "end": 13.635}, {"text": "de", "start": 13.646, "end": 13.751}, {"text": "nivel", "start": 13.762, "end": 14.051}, {"text": "con", "start": 14.063, "end": 14.202}, {"text": "la", "start": 14.214, "end": 14.283}, {"text": "presentación", "start": 14.295, "end": 14.885}, {"text": "de", "start": 14.896, "end": 14.966}, {"text": "seis", "start": 14.977, "end": 15.325}, {"text": "llena", "start": 15.544, "end": 15.799}, {"text": "de", "start": 15.811, "end": 15.915}, {"text": "detalles", "start": 15.926, "end": 16.366}, {"text": "festivos", "start": 16.378, "end": 17.026}, {"text": "Y", "start": 17.722, "end": 17.85}, {"text": "para", "start": 17.861, "end": 18.081}, {"text": "lucirte", "start": 18.093, "end": 18.509}, {"text": "en", "start": 18.521, "end": 18.602}, {"text": "grande", "start": 18.614, "end": 18.961}, {"text": "nuestra", "start": 19.215, "end": 19.528}, {"text": "caja", "start": 19.539, "end": 19.829}, {"text": "de", "start": 19.84, "end": 19.944}, {"text": "nueve", "start": 19.956, "end": 20.222}, {"text": "unidades", "start": 20.234, "end": 20.894}, {"text": "También", "start": 21.99, "end": 22.361}, {"text": "en", "start": 22.372, "end": 22.465}, {"text": "bolsita", "start": 22.476, "end": 22.87}, {"text": "individual", "start": 22.882, "end": 23.402}, {"text": "listas", "start": 23.692, "end": 24.085}, {"text": "para", "start": 24.097, "end": 24.294}, {"text": "regalar", "start": 24.305, "end": 24.838}, {"text": "Haz", "start": 25.934, "end": 26.119}, {"text": "tu", "start": 26.131, "end": 26.235}, {"text": "pedido", "start": 26.247, "end": 26.559}, {"text": "al", "start": 26.571, "end": 26.64}, {"text": "detal", "start": 26.652, "end": 26.964}, {"text": "o", "start": 26.976, "end": 27.036}, {"text": "al", "start": 27.045, "end": 27.138}, {"text": "mayor", "start": 27.15, "end": 27.566}];
+        var RAW_GROUPS = [[0, 3], [4, 6], [7, 10], [11, 13], [14, 17], [18, 21], [22, 25], [26, 27], [28, 31], [32, 35], [36, 39], [40, 43], [44, 47], [48, 49], [50, 53], [54, 56], [57, 60], [61, 64]];
+
+        var GROUPS = RAW_GROUPS.map(function (pair, gi) {
+          var ws = pair[0];
+          var we = pair[1];
+          var nextStart = gi + 1 < RAW_GROUPS.length ? WORDS[RAW_GROUPS[gi + 1][0]].start : 28.12;
+          var rawEnd = WORDS[we].end + 0.35;
+          var gEnd = Math.min(rawEnd, nextStart - 0.04, 28.12);
+          if (gEnd <= WORDS[ws].start + 0.15) {
+            gEnd = Math.min(nextStart - 0.01, WORDS[ws].start + 0.25);
+          }
+          return { wordStart: ws, wordEnd: we, start: WORDS[ws].start, end: gEnd };
+        });
+
+        var container = document.getElementById("hl-container");
+        var tl = gsap.timeline({ paused: true });
+
+        if (GROUPS.length === 0) {
+          tl.to({}, { duration: 28.12 }, 0);
+        }
+
+        GROUPS.forEach(function (g, gi) {
+          var groupWords = WORDS.slice(g.wordStart, g.wordEnd + 1);
+          var grp = document.createElement("div");
+          grp.className = "hl-group";
+          grp.id = "hl-grp-" + gi;
+
+          var groupText = groupWords.map(function (w) { return w.text.toUpperCase(); }).join(" ");
+          var computedSize = fitFontSize(groupText, 40, "800", "Montserrat", 610);
+
+          groupWords.forEach(function (w, i) {
+            var wi = g.wordStart + i;
+            var wordEl = document.createElement("span");
+            wordEl.className = "hl-word";
+            wordEl.id = "hl-w-" + wi;
+            wordEl.style.fontSize = computedSize + "px";
+
+            var bgEl = document.createElement("span");
+            bgEl.className = "hl-word-bg";
+            bgEl.id = "hl-bg-" + wi;
+
+            var textEl = document.createElement("span");
+            textEl.className = "hl-word-text";
+            textEl.id = "hl-txt-" + wi;
+            textEl.textContent = w.text.toUpperCase();
+
+            wordEl.appendChild(bgEl);
+            wordEl.appendChild(textEl);
+            grp.appendChild(wordEl);
+          });
+
+          container.appendChild(grp);
+
+          tl.set(grp, { visibility: "visible" }, g.start);
+          tl.fromTo(
+            grp,
+            { opacity: 0 },
+            { opacity: 1, duration: 0.1, ease: "power2.out" },
+            g.start
+          );
+
+          groupWords.forEach(function (w, i) {
+            var wi = g.wordStart + i;
+            var bgEl = document.getElementById("hl-bg-" + wi);
+            var txtEl = document.getElementById("hl-txt-" + wi);
+            var wDur = Math.max(0.08, w.end - w.start);
+            var wOut = Math.min(w.end, g.end - 0.04);
+
+            tl.set(bgEl, { opacity: 0, scaleX: 0.2 }, g.start);
+            tl.set(txtEl, { color: "#FAF3EC" }, g.start);
+            tl.set(bgEl, { opacity: 1, scaleX: 1 }, w.start);
+            tl.set(txtEl, { color: "#2A140C" }, w.start);
+            if (wOut > w.start + 0.04) {
+              tl.set(bgEl, { opacity: 0, scaleX: 0.2 }, wOut);
+              tl.set(txtEl, { color: "#FAF3EC" }, wOut);
+            }
+          });
+
+          var hideAt = Math.max(g.start + 0.12, g.end - 0.1);
+          tl.fromTo(
+            grp,
+            { opacity: 1 },
+            { opacity: 0, duration: 0.1, ease: "power2.in", immediateRender: false },
+            hideAt
+          );
+          tl.set(grp, { opacity: 0, visibility: "hidden" }, g.end);
+        });
+
+        tl.seek(0);
+        window.__timelines["captions"] = tl;
+      })();
+    </script>
+  </body>
+</html>
