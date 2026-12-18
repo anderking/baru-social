@@ -71,7 +71,20 @@ Vienen decoradas y selladas individualmente en sus bolsitas listas para entregar
 ¿Cuántas barras te gustaría encargar y para qué fecha? 🎄
 ```
 
-### B. Solo Oreos Bañadas en Chocolate *(cajas y al mayor)*
+### B. Pregunta frecuente: Tamaño y tarjeta personalizada en Barras de Chocolate
+**Referencia rápida:** Miden **`8 × 16 cm`**. Al detal salen en bolsita transparente sellada con sticker de BARU; en pedidos al mayor salen organizadas en caja con tarjeta de regalo (o tarjetitas por barra si lo piden).
+
+```text
+Las barras de chocolate vienen selladas individualmente en su bolsita transparente con el sticker de BARU, listas para regalar ✨🍫 (miden 8×16 cm).
+
+Por unidad no incluyen tarjeta impresa, pero bajo pedido sí podemos personalizar un mensaje corto o diseño directamente en el chocolate (como *"Feliz Navidad"*, un nombre corto o motivo especial) 🎄
+
+Además, en pedidos al mayor te las entregamos organizadas en una caja con su tarjeta de regalo — o con tarjetitas individuales por barra, según como prefieras presentarlas 🎁
+
+Cuéntame, ¿aproximadamente cuántas barras te gustaría encargar y para qué fecha las necesitarías?
+```
+
+### C. Solo Oreos Bañadas en Chocolate *(cajas y al mayor)*
 ```text
 ¡Hola! 😊 Y aquí te dejo la info de nuestras Oreos navideñas bañadas en chocolate (precios a tasa BCV):
 
