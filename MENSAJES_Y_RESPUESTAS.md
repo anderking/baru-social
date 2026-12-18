@@ -252,3 +252,23 @@ Para pedidos al detal contamos con entrega inmediata, y los encargos por lote ag
 
 ¿Para qué fecha las necesitas y en qué zona estarías ubicado(a)?
 ```
+
+---
+
+## 7. Datos de Pago Móvil *(para copiar y pegar directo en el banco)*
+
+**Orden de cada bloque:** Teléfono · Cédula · Código del banco (todos los pagos a **tasa BCV**).
+
+### A. Opción Banesco (`0134`)
+```text
+04245843331
+30420243
+0134
+```
+
+### B. Opción Banplus (`0174`)
+```text
+04245843331
+30420243
+0174
+```
