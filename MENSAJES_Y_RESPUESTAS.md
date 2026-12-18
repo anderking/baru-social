@@ -18,15 +18,13 @@ Guía rápida de mensajes probados para copiar, pegar y adaptar en **WhatsApp**,
 ```text
 ¡Hola! 😊 Qué gusto saludarte, gracias por escribir a BARU.
 
-Hacemos entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona 🛵✨
+Preparamos todo 100% fresco en Barquisimeto y Cabudare con delivery cotizado según tu zona (precios a tasa BCV) 🍫🎂
 
-Actualmente puedes encargarnos:
-🍫 Barras de chocolate (entrega inmediata al detal: $3 c/u o promo 2 x $5 · lotes al mayor desde 10 unidades)
-🎄 Oreos navideñas bañadas en chocolate (Caja de 3: $5 · Caja de 6: $9 · Caja de 9: $13,50)
+Actualmente puedes pedirnos:
+🍫 Barras de chocolate navideñas (Al detal: $3 c/u · Promo: 2 x $5 · Al mayor por lotes desde 10 unidades: $2,35 c/u)
+🎄 Oreos navideñas bañadas en chocolate (Individual en bolsita de celofán: $1,50 · Caja de 3: $5 · Caja de 6: $9 · Caja de 9: $13,50)
 🎂 Tortas personalizadas y porciones (Chocolate con arequipe, Samba, brownie de pistacho y más)
 🍪 Brownies, brookies y mesas de dulces
-
-(Todos los precios a tasa BCV)
 
 Para ayudarte rapidito, cuéntame:
 1️⃣ ¿Qué te gustaría encargar?
@@ -212,6 +210,16 @@ Cuéntame cuál prefieres y para qué fecha exacta las necesitas para apartar tu
 - **Oreos:** `¡Hola! 😊 No, al mayor tienen precio especial. ¡Ya te enviamos la info al DM! ✨`
 - **Barras:** `¡Hola! 😊 ¡Ya te enviamos los precios al detal y al mayor por DM! 🍫✨`
 
+### F. Comentario pidiendo dirección, ubicación o número de WhatsApp
+- **Respuesta directa *(sin enlace clicable, ideal para comentar en público)*:**
+```text
+¡Hola! 😊 Realizamos entregas por delivery en Barquisimeto y Cabudare (no contamos con tienda física). Nuestro WhatsApp es el 0424-5843331 o puedes tocar el enlace directo en nuestra bio 📲✨
+```
+- **Variante corta *(cuando ya le respondiste también al DM)*:**
+```text
+¡Hola! 😊 Hacemos entregas en Barquisimeto y Cabudare (sin tienda física). ¡Ya te pasamos nuestro WhatsApp por DM (0424-5843331) y también tienes el link directo en nuestra bio! 📲✨
+```
+
 ---
 
 ## 6. Meta Ads — 3 Preguntas Automáticas (Anuncio de Barras sin precios)
@@ -243,4 +251,59 @@ Realizamos entregas en Barquisimeto y Cabudare 📍
 Para pedidos al detal contamos con entrega inmediata, y los encargos por lote agendados se confirman con el 50% de abono a tasa BCV. Contamos con delivery cotizado según tu zona 🛵✨
 
 ¿Para qué fecha las necesitas y en qué zona estarías ubicado(a)?
+```
+
+---
+
+## 7. Posts para Redes Sociales — Reel de Oreos Navideñas (`reels-oreos-navidad-v01`)
+
+> **Notas clave de esta campaña:**
+> - Las **3 cajas de regalo** (3, 6 y 9 unidades) vienen **acompañadas de deliciosos marshmallows**.
+> - La **bolsita individual** viene únicamente con la Oreo en bolsita navideña (**sin marshmallows**).
+> - Se manejan ventas **al detal y al mayor bajo pedido**, y se invita a **consultar disponibilidad** por si hay unidades listas para **entrega inmediata** o si se agendan bajo pedido (con **50% de abono**, precios a **tasa BCV**).
+
+### A. Propuesta 1 — Instagram Reels *(sin URL clicable; dirige al DM o link en la bio)*
+```text
+¿Te provoca un bocado crujiente esta Navidad? 🎄✨
+
+Nuestras Oreos bañadas en chocolate BARU vienen decoradas a mano con temática navideña, listas para regalar o compartir en mesa 🍫🎁
+
+Elige tu presentación favorita:
+✨ Caja de regalo de 3 unidades
+✨ Caja de regalo de 6 unidades
+✨ Caja de regalo de 9 unidades
+👉 Las tres cajas vienen acompañadas de deliciosos marshmallows 🤍
+
+🎀 También disponibles en bolsitas individuales navideñas (presentación individual en bolsita sellada, sin marshmallows).
+
+📌 Disponibles al detal y al mayor bajo pedido (agendamos con el 50% de abono · precios a tasa BCV).
+⚡ ¿Las necesitas para hoy? Pregúntanos por la disponibilidad del momento para confirmar si tenemos listas para entrega inmediata; si no, ¡con gusto las preparamos bajo pedido para tu fecha!
+🛵 Entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona.
+
+Escríbenos al DM o toca el enlace de WhatsApp en nuestra bio (@baru.sweet) para apartar las tuyas 📲💚
+
+#Barquisimeto #Cabudare #DulcesBarquisimeto #RegalosBarquisimeto #BARUSweet #OreosNavideñas #PostresBarquisimeto #Chocolateria
+```
+
+### B. Propuesta 2 — Facebook / Metricool *(con enlace directo a WhatsApp)*
+```text
+¿Te provoca un bocado crujiente esta Navidad? 🎄✨
+
+Sorprende con nuestras Oreos bañadas en chocolate BARU, decoradas a mano con temática navideña y listas para regalar 🍫🎁
+
+Encuéntralas en:
+✨ Caja de regalo de 3 unidades
+✨ Caja de regalo de 6 unidades
+✨ Caja de regalo de 9 unidades
+👉 Las tres cajas vienen acompañadas de deliciosos marshmallows 🤍
+
+🎀 También disponibles en bolsitas individuales navideñas (presentación individual en bolsita sellada, sin marshmallows).
+
+📌 Disponibles al detal y al mayor bajo pedido (50% de abono para agendar · precios a tasa BCV).
+⚡ ¿Las buscas para entrega inmediata? Consúltanos disponibilidad para ver si tenemos listas al momento, o con gusto las trabajamos bajo pedido para la fecha que necesites.
+🛵 Entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona.
+
+Haz tu pedido o consulta disponibilidad por WhatsApp aquí 👉 https://wa.link/wsay3l
+
+#Barquisimeto #Cabudare #DulcesBarquisimeto #RegalosBarquisimeto #BARUSweet #OreosNavideñas #PostresBarquisimeto #Chocolateria
 ```
