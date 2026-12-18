@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>BARU — Guía de Mensajes y Respuestas</title>
+<style>
+  :root {
+    --bg: #F6EFE6;
+    --card: #FFFFFF;
+    --ink: #2C1810;
+    --muted: #6A4637;
+    --cocoa: #462722;
+    --cream: #EFE8DE;
+    --dark-box: #1B1715;
+    --dark-bar: #2B221E;
+    --dark-text: #FAF5EE;
+    --gold: #E5A952;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 18px 14px 48px 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero {
+    background: linear-gradient(145deg, #462722 0%, #2D1814 100%);
+    color: #FAF3EC;
+    border-radius: 20px;
+    padding: 20px 18px;
+    box-shadow: 0 10px 26px rgba(45, 24, 20, 0.18);
+    margin-bottom: 14px;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 238, 228, 0.28);
+    margin-bottom: 10px;
+  }
+
+  .hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 0 0 8px 0;
+    color: #FFFFFF;
+  }
+
+  .hero p {
+    margin: 0;
+    font-size: 14.5px;
+    color: #EFE5DA;
+  }
+
+  .hero .inline-code {
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFE4B8;
+    font-size: 19px;
+  }
+
+  .nav-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 16px 0;
+  }
+
+  .nav-pill {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--card);
+    color: var(--cocoa);
+    border: 1.5px solid rgba(70, 39, 34, 0.22);
+    border-radius: 999px;
+    padding: 7px 13px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(44, 24, 16, 0.06);
+  }
+
+  .callout {
+    background: #EFE4D6;
+    border-left: 4px solid var(--cocoa);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin: 0 0 16px 0;
+    font-size: 14.5px;
+  }
+
+  .callout p {
+    margin: 0 0 8px 0;
+  }
+
+  .callout ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .callout li {
+    margin-bottom: 5px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid rgba(70, 39, 34, 0.14);
+    border-radius: 20px;
+    padding: 18px 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(44, 24, 16, 0.06);
+  }
+
+  .sec-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    line-height: 1.25;
+    color: var(--cocoa);
+    margin: 0 0 12px 0;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid rgba(70, 39, 34, 0.16);
+  }
+
+  .sub-title {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--cocoa);
+    margin: 18px 0 8px 0;
+  }
+
+  .prose, .mini-label {
+    margin: 8px 0;
+    font-size: 15px;
+    color: var(--ink);
+  }
+
+  .bullets {
+    margin: 8px 0 10px 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+  }
+
+  .bullets li {
+    margin-bottom: 6px;
+  }
+
+  .inline-code {
+    background: #EFE8DE;
+    color: #3D2016;
+    padding: 1px 6px;
+    border-radius: 6px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    font-weight: 600;
+    word-break: break-word;
+  }
+
+  /* Recuadro oscuro estilo código con alto contraste y fácil copia */
+  .msg-box {
+    background: var(--dark-box);
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 10px 0 14px 0;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 6px 16px rgba(20, 12, 8, 0.18);
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .msg-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: var(--dark-bar);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .msg-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .copy-btn {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid rgba(229, 169, 82, 0.45);
+    background: rgba(229, 169, 82, 0.16);
+    color: #FFF6E8;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  .copy-btn.copied {
+    background: #2E7D32;
+    border-color: #66BB6A;
+    color: #FFFFFF;
+  }
+
+  .msg-text {
+    margin: 0;
+    padding: 14px;
+    color: var(--dark-text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.48;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    -webkit-user-select: text;
+    user-select: text;
+  }
+
+  @media print {
+    @page {
+      size: A4 portrait;
+      margin: 12mm;
+    }
+    body {
+      background: #FFFFFF;
+      font-size: 13.5px;
+    }
+    .wrap {
+      max-width: 100%;
+      padding: 0;
+    }
+    .nav-strip, .copy-btn {
+      display: none !important;
+    }
+    .card, .callout, .hero {
+      box-shadow: none;
+    }
+    .hero, .msg-box, .callout, .inline-code {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .msg-text {
+      font-size: 13.5px;
+      padding: 11px 13px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-badge">BARU (@baru.sweet) &bull; Guía Rápida</div>
+      <h1>BARU (<code class="inline-code">@baru.sweet</code>) — Plantillas de Mensajes y Respuestas</h1>
+      <p>Toca <strong>Copiar</strong> (o mantén presionado dentro del recuadro oscuro) y pega directo en WhatsApp o Instagram.</p>
+    </header>
+
+    <nav class="nav-strip" aria-label="Secciones">
+      <a class="nav-pill" href="#sec-1">1. WhatsApp</a>
+<a class="nav-pill" href="#sec-2">2. WhatsApp / Messeng…</a>
+<a class="nav-pill" href="#sec-3">3. Catálogo por Produ…</a>
+<a class="nav-pill" href="#sec-4">4. WhatsApp</a>
+<a class="nav-pill" href="#sec-5">5. Instagram</a>
+<a class="nav-pill" href="#sec-6">6. Meta Ads</a>
+    </nav>
+
+    <p class="prose">Guía rápida de mensajes probados para copiar, pegar y adaptar en <strong>WhatsApp</strong>, <strong>Instagram (comentarios / DM)</strong> y <strong>Meta Ads</strong>.</p>
+<div class="callout"><p><strong>Recordatorios fijos al enviar mensajes:</strong></p><ul><li>Usar siempre <strong>"barras de chocolate"</strong> (no <em>"tabletas"</em> ni <em>"artesanales"</em>).</li><li>Usar <strong>"Oreos bañadas en chocolate"</strong> (sin dividir blanco/oscuro salvo pedido expreso).</li><li>Todos los precios son referenciados a <strong>tasa BCV</strong>; pedidos bajo encargo / lotes grandes se confirman con <strong>50% de abono</strong>.</li><li>En <strong>WhatsApp y Facebook</strong> usar el enlace directo <code class="inline-code">https://wa.link/wsay3l</code>; en <strong>comentarios o captions de Instagram</strong> dirigir al <strong>DM o al link en la bio</strong> (las URLs no son clicables ahí).</li><li><strong>Tienda física:</strong> No mencionar <em>"no tenemos tienda física"</em> de entrada en mensajes generales; aclararlo únicamente si el cliente pregunta por la ubicación.</li></ul></div>
+
+    <section class="card" id="sec-1">
+<h2 class="sec-title">1. WhatsApp — Primer Contacto (Mensaje Genérico)</h2>
+<p class="prose"><strong>Cuándo usarlo:</strong> Cuando llega el mensaje automático <em>"Hola, quisiera información para un pedido."</em></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-1" onclick="copyMsg('msg-1', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-1">¡Hola! 😊 Qué gusto saludarte, gracias por escribir a BARU.
+
+Preparamos todo 100% fresco en Barquisimeto y Cabudare con delivery cotizado según tu zona (precios a tasa BCV) 🍫🎂
+
+Actualmente puedes pedirnos:
+🍫 Barras de chocolate (Al detal: $3 c/u · Promo: 2 x $5 · Al mayor por lotes desde 10 unidades: $2,35 c/u)
+🎄 Oreos navideñas bañadas en chocolate (Individual en bolsita de celofán: $1,50 · Caja de 3: $5 · Caja de 6: $9 · Caja de 9: $13,50)
+🎂 Tortas personalizadas y porciones (Chocolate con arequipe, Samba, brownie de pistacho y más)
+🍪 Brownies, brookies y mesas de dulces
+
+Para ayudarte rapidito, cuéntame:
+1️⃣ ¿Qué te gustaría encargar?
+2️⃣ ¿Para qué fecha y zona de entrega sería? ✨</pre>
+</div>
+</section>
+<section class="card" id="sec-2">
+<h2 class="sec-title">2. WhatsApp / Messenger — Consultas por Ubicación desde Story (Barras 2 x $5)</h2>
+<p class="prose"><strong>Cuándo usarlo:</strong> Cuando preguntan <em>"¿Dónde están ubicados en Barquisimeto?"</em> tras ver una Story de barras al detal.</p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-2" onclick="copyMsg('msg-2', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-2">¡Hola! 😊 Qué gusto saludarte, gracias por escribirnos.
+
+Actualmente no contamos con tienda física, pero realizamos entregas en Barquisimeto y Cabudare con servicio de delivery cotizado según tu zona 🛵✨
+
+Todas nuestras barras de chocolate están disponibles para entrega inmediata en promoción 2 x $5 y una en $3 (tasa BCV), y vienen selladas listas para entregar 🎄🍫
+
+Si prefieres, puedes escribirnos directo por WhatsApp aquí 👉 https://wa.link/wsay3l</pre>
+</div>
+</section>
+<section class="card" id="sec-3">
+<h2 class="sec-title">3. Catálogo por Producto (Para enviar con foto de referencia)</h2>
+<h3 class="sub-title">A. Solo Barras de Chocolate <em>(detal y por lotes)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-3" onclick="copyMsg('msg-3', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-3">¡Hola! 😊 Por aquí te paso los detalles de nuestras barras de chocolate (todos los precios a tasa BCV):
+
+🍫 Al detal (listas para entrega inmediata):
+• 1 barra: $3
+• Promo: 2 x $5
+
+🎁 Al mayor / por lotes (a partir de 10 unidades):
+• Precio por lote: $2,35 c/u
+
+Vienen decoradas y selladas individualmente en sus bolsitas listas para entregar ✨
+
+📍 Hacemos entregas en Barquisimeto y Cabudare con delivery cotizado según tu zona (para lotes grandes bajo pedido trabajamos con el 50% de abono).
+
+¿Cuántas barras te gustaría encargar y para qué fecha? 🎄</pre>
+</div>
+<h3 class="sub-title">B. Pregunta frecuente: Tamaño y tarjeta personalizada en Barras de Chocolate</h3>
+<p class="prose"><strong>Referencia rápida:</strong> Miden <strong><code class="inline-code">8 × 16 cm</code></strong>. Al detal salen en bolsita transparente sellada con sticker de BARU; en pedidos al mayor salen organizadas en caja con tarjeta de regalo (o tarjetitas por barra si lo piden).</p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-4" onclick="copyMsg('msg-4', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-4">Las barras de chocolate vienen selladas individualmente en su bolsita transparente con el sticker de BARU, listas para entregar ✨🍫 (miden 8×16 cm).
+
+Por unidad no incluyen tarjeta impresa, pero bajo pedido sí podemos personalizar un mensaje corto o diseño directamente en el chocolate (como *"Feliz Navidad"*, un nombre corto o motivo especial) 🎄
+
+Además, en pedidos al mayor te las entregamos organizadas en una caja con su tarjeta de regalo — o con tarjetitas individuales por barra, según como prefieras presentarlas 🎁
+
+Cuéntame, ¿aproximadamente cuántas barras te gustaría encargar y para qué fecha las necesitarías?</pre>
+</div>
+<p class="prose"><strong>Variación 1 — Corta y al grano <em>(lectura rápida en móvil)</em>:</strong></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-5" onclick="copyMsg('msg-5', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-5">Por unidad vienen selladas en su bolsita transparente con la etiqueta de BARU, sin tarjeta impresa ✨🍫 Si las deseas personalizadas bajo pedido, podemos colocar un mensaje corto o diseño directo en el chocolate (como *"Feliz Navidad"* o un nombre).
+
+Para pedidos al mayor sí las entregamos organizadas en su caja con tarjeta de regalo — o con tarjetitas individuales por barra, como tú prefieras 🎁
+
+¿Cuántas barras estarías buscando aproximadamente y para qué fecha?</pre>
+</div>
+<p class="prose"><strong>Variación 2 — Enfoque Negocios / Regalos Corporativos:</strong></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-6" onclick="copyMsg('msg-6', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-6">Al detal nuestras barras de chocolate vienen selladas individualmente con el sticker de BARU, listas para entregar ✨🍫
+
+En pedidos al mayor o por lotes las adaptamos súper bien para regalar a clientes o equipos: podemos personalizar el mensaje corto o diseño directamente en el chocolate bajo pedido, y entregarlas apiladas en su caja con una tarjeta de regalo — o con tarjetitas individuales para cada barra, según lo que prefieras 🎄🎁
+
+¿Para qué fecha las necesitarías y qué cantidad aproximada te gustaría cotizar?</pre>
+</div>
+<p class="prose"><strong>Variación 3 — Cálida y enfocada en regalo / intercambio:</strong></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-7" onclick="copyMsg('msg-7', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-7">¡Claro! Por unidad vienen en su bolsita sellada con el sticker de BARU, listas para entregar ✨🍫 De momento la presentación individual no trae tarjeta impresa, pero bajo pedido podemos personalizar un diseño o frase corta directo en el chocolate (como *"Feliz Navidad"* o un nombre especial) 🎄
+
+Y si encargas al mayor, te las preparamos ordenadas en una caja con su tarjeta de regalo incluida — o con tarjetitas por barra si deseas entregarlas una por una 🎁
+
+Cuéntame, ¿cuántas barras te gustaría encargar y para cuándo las necesitas? 😊</pre>
+</div>
+<h3 class="sub-title">C. Solo Oreos Bañadas en Chocolate <em>(cajas y al mayor)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-8" onclick="copyMsg('msg-8', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-8">¡Hola! 😊 Aquí te dejo la info de nuestras Oreos navideñas bañadas en chocolate (precios a tasa BCV):
+
+🎁 Precios al detal por caja:
+• Caja de 3: $5
+• Caja de 6: $9
+• Caja de 9: $13,50
+
+✨ Pedidos al mayor:
+A partir de cierta cantidad de Oreos manejamos precio especial, y podemos adaptarlas a tu gusto: ya sea en una caja más grande personalizada, repartidas en varias cajitas o distribuidas en distintas bolsas selladas listas para regalar 🎄
+
+📍 Trabajamos bajo pedido con entregas en Barquisimeto y Cabudare (delivery cotizado según tu zona y 50% de abono para agendar).
+
+Cuéntame, ¿aproximadamente cuántas Oreos o cajitas estarías buscando y para qué fecha? 📲</pre>
+</div>
+</section>
+<section class="card" id="sec-4">
+<h2 class="sec-title">4. WhatsApp — Flujo para Cotizar y Cerrar Lotes Grandes</h2>
+<h3 class="sub-title">Paso 1: Respuesta rápida mientras se cotiza <em>(nunca decir "estoy sacando cuentas")</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-9" onclick="copyMsg('msg-9', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-9">¡Hola! 😊 Qué gusto saludarte, gracias por escribirnos.
+
+Con mucho gusto estamos cotizando tu pedido para ofrecerte un excelente precio por todo el lote, y en unos minutos te enviamos los detalles ✨🎄
+
+Mientras tanto, cuéntame: ¿para qué fecha lo necesitarías aproximadamente y en qué zona de Barquisimeto/Cabudare sería?</pre>
+</div>
+<h3 class="sub-title">Paso 2: Plantilla de cotización de lote de Barras <em>(ajustar cantidad y total)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-10" onclick="copyMsg('msg-10', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-10">¡Listo! Por aquí te pasamos la cotización de las barras de chocolate navideñas (precios a tasa BCV):
+
+🍫 [CANTIDAD] barras de chocolate edición Navidad:
+• Precio al mayor: $2,35 c/u
+• Total: $[TOTAL] (+ el costo del delivery según tu zona)
+
+Todas vienen decoradas y selladas individualmente en sus bolsitas listas para entregar ✨🎄
+
+Para apartar la fecha e iniciar la producción trabajamos con el 50% de abono.</pre>
+</div>
+<h3 class="sub-title">Paso 3: Plantilla de cotización de lote de Cajitas de Oreos <em>(ajustar cantidad, precio y total)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-11" onclick="copyMsg('msg-11', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-11">Y por aquí te paso la cotización de las cajitas navideñas (precios a tasa BCV):
+
+🎁 [CANTIDAD] cajitas de Oreos bañadas en chocolate (presentación de 3 unidades):
+• Precio al mayor: $[PRECIO_UNITARIO] c/u
+• Total: $[TOTAL] (+ costo del delivery según tu zona)
+
+Cada cajita viene lista para entregar con 3 Oreos decoradas a mano, marshmallows, cajita con visor y su lacito navideño 🎄✨</pre>
+</div>
+<h3 class="sub-title">Paso 4: Cuando el cliente responde <em>"ya te confirmo el pedido"</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-12" onclick="copyMsg('msg-12', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-12">¡Excelente! Quedamos súper atentos a tu confirmación ✨🎄
+
+Apenas definas qué opción prefieres y para qué fecha las necesitarías, nos avisas para apartarte el cupo en nuestra agenda navideña y pasarte los datos del 50% de abono 😊🍫</pre>
+</div>
+<h3 class="sub-title">Paso 5: Opciones de Delivery según zona <em>(después de confirmar precios)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-13" onclick="copyMsg('msg-13', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-13">¡Perfecto! Con el tema de la entrega te ofrecemos dos opciones para que elijas la que te quede más cómoda (a tasa BCV):
+
+📍 Entrega en [ZONA A, ej. Cabudare]: $[MONTO A]
+📍 Entrega directa en [ZONA B, ej. La 50]: $[MONTO B]
+
+Cuéntame cuál prefieres y para qué fecha exacta las necesitas para apartar tu cupo con el 50% de abono ✨🎄</pre>
+</div>
+</section>
+<section class="card" id="sec-5">
+<h2 class="sec-title">5. Instagram — Comentarios Públicos</h2>
+<div class="callout"><p><strong>Regla:</strong> No publicar precios al mayor exactos en comentarios (ni poner URLs esperando que sean clicables). Si la cuenta del cliente es privada y no se le puede enviar DM directo, dar la información clave corta ahí mismo e invitarle a escribir al DM o al link de WhatsApp en la bio.</p></div>
+<h3 class="sub-title">A. Comentario en Barras de Chocolate <em>("Precio")</em> — Variante 1</h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-14" onclick="copyMsg('msg-14', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-14">¡Hola! 😊 Nuestras barras de chocolate están en $3 c/u o promo 2 x $5 al detal (entrega inmediata, tasa BCV), y manejamos precio especial al mayor a partir de 10 unidades 🍫🎄 Escríbenos al DM o al WhatsApp en nuestra bio para cotizar tu pedido.</pre>
+</div>
+<h3 class="sub-title">B. Comentario en Barras de Chocolate <em>("Precio")</em> — Variante 2 <em>(para evitar repetir texto)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-15" onclick="copyMsg('msg-15', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-15">¡Hola! 😊 Al detal las barras están en $3 la unidad o promo 2 x $5 (para entrega inmediata a tasa BCV), y a partir de 10 unidades manejamos precio especial por lote ✨🍫 Escríbenos al DM o al link de WhatsApp de nuestra bio y con gusto cotizamos tu pedido.</pre>
+</div>
+<h3 class="sub-title">C. Comentario en Oreos Navideñas <em>(preguntando por precio al mayor)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-16" onclick="copyMsg('msg-16', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-16">¡Hola! 😊 No, al mayor manejamos precio especial a partir de cierta cantidad de Oreos (tasa BCV) y las adaptamos en una caja más grande personalizada, varias cajitas o bolsas selladas listas para regalar 🎄✨ Escríbenos al DM o al WhatsApp en nuestra bio para cotizarte según cuántas necesites.</pre>
+</div>
+<h3 class="sub-title">D. Comentario en Oreos Navideñas <em>(preguntando por una cantidad específica, ej. 20 cajas)</em></h3>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-17" onclick="copyMsg('msg-17', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-17">¡Hola! 😊 Para [CANTIDAD] cajitas navideñas (presentación de 3 Oreos bañadas en chocolate, con marshmallows, visor y lacito) manejamos precio especial al mayor a tasa BCV, y también contamos con presentación individual en papel celofán 🎄✨ Escríbenos al DM o al enlace de WhatsApp en nuestra bio para pasarte la cotización exacta y coordinar la fecha de entrega.</pre>
+</div>
+<h3 class="sub-title">E. Comentario corto cuando SÍ se le pudo enviar DM</h3>
+<ul class="bullets"></ul>
+<p class="mini-label"><strong>Oreos:</strong></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-18" onclick="copyMsg('msg-18', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-18">¡Hola! 😊 No, al mayor tienen precio especial. ¡Ya te enviamos la info al DM! ✨</pre>
+</div>
+<ul class="bullets"></ul>
+<p class="mini-label"><strong>Barras:</strong></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-19" onclick="copyMsg('msg-19', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-19">¡Hola! 😊 ¡Ya te enviamos los precios al detal y al mayor por DM! 🍫✨</pre>
+</div>
+<h3 class="sub-title">F. Comentario pidiendo dirección, ubicación o número de WhatsApp</h3>
+<ul class="bullets"><li><strong>Respuesta directa <em>(sin enlace clicable, ideal para comentar en público)</em>:</strong></li></ul>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-20" onclick="copyMsg('msg-20', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-20">¡Hola! 😊 Realizamos entregas por delivery en Barquisimeto y Cabudare (no contamos con tienda física). Nuestro WhatsApp es el 0424-5843331 o puedes tocar el enlace directo en nuestra bio 📲✨</pre>
+</div>
+<ul class="bullets"><li><strong>Variante corta <em>(cuando ya le respondiste también al DM)</em>:</strong></li></ul>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-21" onclick="copyMsg('msg-21', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-21">¡Hola! 😊 Hacemos entregas en Barquisimeto y Cabudare (sin tienda física). ¡Ya te pasamos nuestro WhatsApp por DM (0424-5843331) y también tienes el link directo en nuestra bio! 📲✨</pre>
+</div>
+</section>
+<section class="card" id="sec-6">
+<h2 class="sec-title">6. Meta Ads — 3 Preguntas Automáticas (Anuncio de Barras sin precios)</h2>
+<p class="prose"><strong>Pregunta 1:</strong> <code class="inline-code">¿Qué precio tienen al detal y por lotes al mayor?</code></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-22" onclick="copyMsg('msg-22', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-22">¡Hola! 😊 Qué gusto saludarte, gracias por escribir a BARU.
+
+Nuestras barras de chocolate edición especial de Navidad tienen un valor de:
+🍫 Al detal: $3 c/u o promo 2 x $5 (tasa BCV)
+🎁 Al mayor (desde 10 barras): precio especial según el tamaño de tu lote (tasa BCV)
+
+Cuéntame, ¿cuántas barras te gustaría encargar aproximadamente? ✨</pre>
+</div>
+<p class="prose"><strong>Pregunta 2:</strong> <code class="inline-code">¿Qué sabores o diseños navideños tienen disponibles?</code></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-23" onclick="copyMsg('msg-23', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-23">Tenemos edición especial de Navidad en chocolate oscuro y chocolate blanco marmoleado 🎄🍫
+
+Todas se preparan frescas, vienen decoradas con motivos navideños y selladas individualmente listas para regalar a clientes, empleados, amigos o familia.
+
+¿Las prefieres surtidas o de algún diseño en especial? 🎁</pre>
+</div>
+<p class="prose"><strong>Pregunta 3:</strong> <code class="inline-code">¿Con cuánto tiempo se encargan y hacen delivery?</code></p>
+<div class="msg-box">
+  <div class="msg-bar">
+    <span class="msg-label">Mensaje listo</span>
+    <button type="button" class="copy-btn" data-target="msg-24" onclick="copyMsg('msg-24', this)">Copiar</button>
+  </div>
+  <pre class="msg-text" id="msg-24">Realizamos entregas en Barquisimeto y Cabudare 📍
+
+Para pedidos al detal contamos con entrega inmediata, y los encargos por lote agendados se confirman con el 50% de abono a tasa BCV. Contamos con delivery cotizado según tu zona 🛵✨
+
+¿Para qué fecha las necesitas y en qué zona estarías ubicado(a)?</pre>
+</div>
+</section>
+  </div>
+
+<script>
+function copyMsg(id, btn) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  var text = el.innerText || el.textContent || "";
+
+  function markCopied() {
+    var orig = btn.getAttribute("data-orig") || btn.textContent;
+    btn.setAttribute("data-orig", orig);
+    btn.textContent = "Copiado ✓";
+    btn.classList.add("copied");
+    setTimeout(function() {
+      btn.textContent = orig;
+      btn.classList.remove("copied");
+    }, 1800);
+  }
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied).catch(function() {
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+
+function fallbackCopy(text, done) {
+  var ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed";
+  ta.style.top = "-9999px";
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  ta.setSelectionRange(0, text.length);
+  try {
+    document.execCommand("copy");
+    done();
+  } catch (e) {}
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>
