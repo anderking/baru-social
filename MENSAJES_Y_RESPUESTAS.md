@@ -84,6 +84,33 @@ Además, en pedidos al mayor te las entregamos organizadas en una caja con su ta
 Cuéntame, ¿aproximadamente cuántas barras te gustaría encargar y para qué fecha las necesitarías?
 ```
 
+**Variación 1 — Corta y al grano *(lectura rápida en móvil)*:**
+```text
+Por unidad vienen selladas en su bolsita transparente con la etiqueta de BARU, sin tarjeta impresa ✨🍫 Si las deseas personalizadas bajo pedido, podemos colocar un mensaje corto o diseño directo en el chocolate (como *"Feliz Navidad"* o un nombre).
+
+Para pedidos al mayor sí las entregamos organizadas en su caja con tarjeta de regalo — o con tarjetitas individuales por barra, como tú prefieras 🎁
+
+¿Cuántas barras estarías buscando aproximadamente y para qué fecha?
+```
+
+**Variación 2 — Enfoque Negocios / Regalos Corporativos:**
+```text
+Al detal nuestras barras de chocolate vienen selladas individualmente con el sticker de BARU, listas para entregar ✨🍫
+
+En pedidos al mayor o por lotes las adaptamos súper bien para regalar a clientes o equipos: podemos personalizar el mensaje corto o diseño directamente en el chocolate bajo pedido, y entregarlas apiladas en su caja con una tarjeta de regalo — o con tarjetitas individuales para cada barra, según lo que prefieras 🎄🎁
+
+¿Para qué fecha las necesitarías y qué cantidad aproximada te gustaría cotizar?
+```
+
+**Variación 3 — Cálida y enfocada en regalo / intercambio:**
+```text
+¡Claro! Por unidad vienen en su bolsita sellada con el sticker de BARU, listas para regalar ✨🍫 De momento la presentación individual no trae tarjeta impresa, pero bajo pedido podemos personalizar un diseño o frase corta directo en el chocolate (como *"Feliz Navidad"* o un nombre especial) 🎄
+
+Y si encargas al mayor, te las preparamos ordenadas en una caja con su tarjeta de regalo incluida — o con tarjetitas por barra si deseas entregarlas una por una 🎁
+
+Cuéntame, ¿cuántas barras te gustaría encargar y para cuándo las necesitas? 😊
+```
+
 ### C. Solo Oreos Bañadas en Chocolate *(cajas y al mayor)*
 ```text
 ¡Hola! 😊 Y aquí te dejo la info de nuestras Oreos navideñas bañadas en chocolate (precios a tasa BCV):
