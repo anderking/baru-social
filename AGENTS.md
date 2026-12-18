@@ -47,6 +47,7 @@ Reglas fijas de marca, vocabulario y archivos para todo trabajo dentro de este p
 ## 6. Memoria Continua y Plantillas del Proyecto
 - Para conocer la cronología completa de la marca, iteraciones pasadas, aprendizajes y pendientes actuales, lee [`HISTORIAL_BARU.md`](./HISTORIAL_BARU.md) al iniciar tareas de estrategia, nuevos productos o planificación.
 - Para redactar respuestas a clientes en WhatsApp, comentarios/DM de Instagram o Meta Ads, consulta [`MENSAJES_Y_RESPUESTAS.md`](./MENSAJES_Y_RESPUESTAS.md) y mantén los guiones actualizados cuando cambien precios, promos o políticas.
+- Para consultar o registrar clientes con ventas cerradas e histórico de pedidos/pagos, revisa y actualiza [`CLIENTES_Y_VENTAS.md`](./CLIENTES_Y_VENTAS.md).
 - Al cerrar hitos relevantes (nuevas campañas, lanzamientos de productos o cambios de catálogo), actualiza `HISTORIAL_BARU.md` con una síntesis breve y súbelo al repositorio.
 
 ---

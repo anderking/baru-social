@@ -180,6 +180,18 @@ Apenas definas qué opción prefieres y para qué fecha las necesitarías, nos a
 Cuéntame cuál prefieres y para qué fecha exacta las necesitas para apartar tu cupo con el 50% de abono ✨🎄
 ```
 
+### Paso 6: Pago recibido y pedido agendado *(confirmación final)*
+```text
+¡Pago recibido y verificado! 🎉 Muchísimas gracias por tu compra y confianza en BARU ✨🍫
+
+Tu pedido ya quedó oficialmente agendado para el [FECHA DE ENTREGA]:
+• [CANTIDAD Y DETALLE DEL PEDIDO]
+• Zona de entrega: [ZONA]
+• Restante al entregar: $[MONTO_RESTANTE] (tasa BCV) + costo del delivery
+
+Más cerca de la fecha te escribimos para coordinar la hora exacta de entrega y confirmar tu ubicación 🛵🎄 ¡Que tengas un excelente día!
+```
+
 ---
 
 ## 5. Instagram — Comentarios Públicos
