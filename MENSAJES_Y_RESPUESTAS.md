@@ -232,6 +232,21 @@ Más cerca de la fecha te escribimos para coordinar la hora exacta de entrega y 
 ¡Hola! 😊 Hacemos entregas en Barquisimeto y Cabudare (sin tienda física). ¡Ya te pasamos nuestro WhatsApp por DM (0424-5843331) y también tienes el link directo en nuestra bio! 📲✨
 ```
 
+### G. Comentario en Oreos Navideñas *(preguntando por precio individual)*
+```text
+¡Hola! 😊 La Oreo bañada en chocolate individual en bolsita de celofán tiene un valor de $1,50 (tasa BCV). También las tenemos en cajitas de regalo: Caja de 3 ($5), Caja de 6 ($9) y Caja de 9 ($13,50) ✨🎄 Escríbenos al DM o al enlace de WhatsApp en nuestra bio para hacer tu pedido.
+```
+
+### H. Comentario de cariño / elogio *("Amo los postres de BARU ❤️")*
+- **Variante 1 *(cálida y cercana)*:**
+```text
+¡Muchísimas gracias por ese cariño! 🥰❤️ Nos llena de alegría saber que disfrutas nuestros postres, ¡los hacemos con todo el amor del mundo para ustedes! ✨🍫
+```
+- **Variante 2 *(corta con pregunta para generar conversación)*:**
+```text
+¡Awww, mil gracias! 🥰❤️ ¿Cuál es tu favorito de BARU hasta ahora? ✨🍫
+```
+
 ---
 
 ## 6. Meta Ads — 3 Preguntas Automáticas (Anuncio de Barras sin precios)
